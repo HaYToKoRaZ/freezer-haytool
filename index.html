@@ -290,6 +290,35 @@
       </div>
     </section>
 
+    <section id="screenshots" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="shots_title">App Screenshots</h2>
+        <p class="shots-sub" data-i18n="shots_sub">Real screenshots captured straight from an Android device. Tap any screen to zoom in.</p>
+        <div class="shots-grid">
+          <figure class="shot-card">
+            <img src="assets/screenshots/01_main.png" width="1080" height="2400" loading="lazy" alt="Freezer HaYTooL Main Screen — App List &amp; Filters" />
+            <figcaption data-i18n="shot_main">Main Screen &amp; Filters</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="assets/screenshots/02_profiles.png" width="1080" height="2400" loading="lazy" alt="Freezer HaYTooL Snapshot Profiles" />
+            <figcaption data-i18n="shot_profiles">Snapshot Profiles</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="assets/screenshots/03_settings.png" width="1080" height="2400" loading="lazy" alt="Freezer HaYTooL Settings — Theme, Icon &amp; 7 Languages" />
+            <figcaption data-i18n="shot_settings">Settings &amp; 7 Languages</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="assets/screenshots/04_backup.png" width="1080" height="2400" loading="lazy" alt="Freezer HaYTooL JSON Backup &amp; Batch Widget Restore" />
+            <figcaption data-i18n="shot_backup">JSON Backup</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="assets/screenshots/05_about.png" width="1080" height="2400" loading="lazy" alt="Freezer HaYTooL About Screen" />
+            <figcaption data-i18n="shot_about">About &amp; Ecosystem</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <section id="engines" class="section section-alt">
       <div class="container">
         <h2 class="section-title" data-i18n="engines_title">Built for Both Root &amp; Non-Root Phones</h2>
@@ -326,5 +355,9 @@
   </footer>
 
   <script src="app.js"></script>
+  <div class="shot-lightbox" id="shotLightbox" aria-hidden="true" role="dialog" aria-label="Screenshot Preview">
+    <button type="button" class="shot-lightbox-close" id="shotLightboxClose" aria-label="Close">×</button>
+    <img id="shotLightboxImg" src="" alt="" />
+  </div>
 </body>
 </html>

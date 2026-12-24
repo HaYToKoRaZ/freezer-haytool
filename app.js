@@ -21,6 +21,8 @@ const I18N = {
     f4_title: "JSON Yedek & Seri Widget Yükleme", f4_desc: "Tüm widget'larını, profillerini ve donuk uygulama listeni yerel JSON dosyasına yedekle; yeni cihazda widget'ları seri kuyrukla geri yükle.",
     f5_title: "Korumalı Uygulamalar & Çoklu Seçim", f5_desc: "Kritik uygulamalarını kilitleyip yanlışlıkla dondurulmasını engelle. Uzun basarak onlarca uygulamayı tek seferde dondur veya aç.",
     f6_title: "Canlı Senkronizasyon & A–Z Hızlı Erişim", f6_desc: "Harici uygulamalarla yapılan dondurmalarda widget'lar anında güncellenir. Kalıcı filtreler, boyut/tarih sıralaması ve A–Z harf çubuğu ile anında bul.",
+    shots_title: "Uygulama Ekran Görüntüleri", shots_sub: "Android cihazdan alınmış gerçek ve güncel ekran görüntüleri. Büyütmek için herhangi birine dokunun.",
+    shot_main: "Ana Ekran & Filtreler", shot_profiles: "Anlık Düzen Profilleri", shot_settings: "Ayarlar & 7 Dil", shot_backup: "JSON Yedekleme", shot_about: "Hakkında & Ekosistem",
     engines_title: "Hem Rootlu Hem Rootsuz Cihazlar İçin",
     e1_desc: "Rootlu cihazlarda anında çalışır; Ayarlar içinde tek tıkla Root Test aracı içerir.",
     e2_desc: "Root olmadan Kablosuz Hata Ayıklama + Shizuku ile tam dondurma ve açma gücü.",
@@ -47,6 +49,8 @@ const I18N = {
     f4_title: "JSON Backup & Batch Widget Restore", f4_desc: "Export widgets, profiles, and frozen apps to a local JSON file and batch-restore your home screen widgets rapidly.",
     f5_title: "Protected Apps & Multi-Select", f5_desc: "Lock critical apps against accidental freezing. Long-press to batch freeze or unfreeze dozens of apps at once.",
     f6_title: "Live Sync & A–Z Fast Index", f6_desc: "Widgets update live even when apps are frozen by external tools. Persistent filters, size/date sorting, and an A–Z index sidebar.",
+    shots_title: "App Screenshots", shots_sub: "Real screenshots captured straight from an Android device. Tap any screen to zoom in.",
+    shot_main: "Main Screen & Filters", shot_profiles: "Snapshot Profiles", shot_settings: "Settings & 7 Languages", shot_backup: "JSON Backup", shot_about: "About & Ecosystem",
     engines_title: "Built for Both Root & Non-Root Phones",
     e1_desc: "Works out of the box on rooted phones with a built-in one-tap Root Test in Settings.",
     e2_desc: "Full freeze/unfreeze power without root using Wireless Debugging + Shizuku.",
@@ -238,3 +242,25 @@ applyLang(detectInitialLang(), true);
 document.querySelectorAll(".lang-btn").forEach(btn => {
   btn.addEventListener("click", () => applyLang(btn.dataset.lang, true));
 });
+
+// === SCREENSHOTS LIGHTBOX ===
+const shotLightbox = document.getElementById("shotLightbox");
+const shotLightboxImg = document.getElementById("shotLightboxImg");
+function closeLightbox() {
+  if (!shotLightbox) return;
+  shotLightbox.classList.remove("open");
+  shotLightbox.setAttribute("aria-hidden", "true");
+}
+document.querySelectorAll(".shot-card").forEach(card => {
+  card.addEventListener("click", () => {
+    const img = card.querySelector("img");
+    if (!img || !shotLightbox || !shotLightboxImg) return;
+    shotLightboxImg.src = img.src;
+    shotLightboxImg.alt = img.alt;
+    shotLightbox.classList.add("open");
+    shotLightbox.setAttribute("aria-hidden", "false");
+  });
+});
+document.getElementById("shotLightboxClose")?.addEventListener("click", closeLightbox);
+shotLightbox?.addEventListener("click", e => { if (e.target === shotLightbox) closeLightbox(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeLightbox(); });
