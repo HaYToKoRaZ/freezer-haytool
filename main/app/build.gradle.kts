@@ -12,6 +12,13 @@ val keystoreProps = Properties().apply {
     }
 }
 
+val debugKeystorePropsFile = rootProject.file("keystore.debug.properties")
+val debugKeystoreProps = Properties().apply {
+    if (debugKeystorePropsFile.exists()) {
+        debugKeystorePropsFile.inputStream().use { load(it) }
+    }
+}
+
 android {
     namespace = "com.haytool.freezer"
     compileSdk = 35
@@ -20,8 +27,8 @@ android {
         applicationId = "com.haytool.freezer"
         minSdk = 26
         targetSdk = 35
-        versionCode = 12
-        versionName = "1.0.6"
+        versionCode = 13
+        versionName = "1.0.7"
     }
 
     signingConfigs {
@@ -31,6 +38,14 @@ android {
                 storePassword = keystoreProps.getProperty("storePassword")
                 keyAlias = keystoreProps.getProperty("keyAlias")
                 keyPassword = keystoreProps.getProperty("keyPassword")
+            }
+        }
+        if (debugKeystorePropsFile.exists()) {
+            create("sharedDebug") {
+                storeFile = file(debugKeystoreProps.getProperty("storeFile"))
+                storePassword = debugKeystoreProps.getProperty("storePassword")
+                keyAlias = debugKeystoreProps.getProperty("keyAlias")
+                keyPassword = debugKeystoreProps.getProperty("keyPassword")
             }
         }
     }
@@ -49,6 +64,9 @@ android {
         }
         debug {
             applicationIdSuffix = ".debug"
+            if (debugKeystorePropsFile.exists()) {
+                signingConfig = signingConfigs.getByName("sharedDebug")
+            }
         }
     }
 

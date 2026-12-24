@@ -3,6 +3,11 @@
 This file contains version-based details of improvements, bug fixes, and optimizations made in the **Freezer HaYTooL** Android application.
 Bu dosyada, **Freezer HaYTooL** Android uygulamasında yapılan geliştirmeler, hata düzeltmeleri ve optimizasyonlar sürüm bazlı olarak listelenmektedir.
 
+## [1.0.7] - 2026-12-25
+- **fix(signing/ci):** Sabit ortak imza anahtarı (`sharedDebug` + GitHub Secrets) eklendi; yerel derleme ve GitHub Releases APK'ları artık aynı anahtarla imzalandığından kaldırmadan üstüne güncellenir.
+- **feat(ui/about):** Hakkında ekranına sıfır ek kütüphaneli kristal logo nefes ışıltısı ve kademeli kart giriş animasyonu eklendi.
+- **feat(web/hyperframes):** Web sitesi Google Fonts (`Plus Jakarta Sans`, `Inter`, `Cairo`) ve 5 gerçek ekran görüntüsünü dönen etkileşimli **3D HyperFrames vitrini** ile güncellendi.
+
 ## [1.0.6] - 2026-12-25
 - **docs(screenshots/readme):** `v1.0.5` ile çakışmasız alınan 5 gerçek uygulama ekran görüntüsü `README.md` ve `websites/` vitrin galerisine eklendi; `websites` dalına özel `README.md` oluşturuldu.
 

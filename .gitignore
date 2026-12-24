@@ -4,6 +4,7 @@ local.properties
 *.keystore
 signing.properties
 keystore.properties
+keystore.debug.properties
 google-services.json
 .env
 .env.local

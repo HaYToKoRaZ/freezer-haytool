@@ -18,18 +18,35 @@
         android:layout_weight="1">
 
         <LinearLayout
+            android:id="@+id/aboutContent"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:gravity="center_horizontal"
             android:orientation="vertical"
             android:padding="16dp">
 
-            <ImageView
-                android:id="@+id/ivAboutLogo"
-                android:layout_width="76dp"
-                android:layout_height="76dp"
-                android:contentDescription="@string/app_name"
-                android:src="@mipmap/ic_launcher" />
+            <FrameLayout
+                android:id="@+id/aboutLogoStage"
+                android:layout_width="112dp"
+                android:layout_height="112dp"
+                android:layout_marginTop="4dp">
+
+                <View
+                    android:id="@+id/aboutLogoGlow"
+                    android:layout_width="108dp"
+                    android:layout_height="108dp"
+                    android:layout_gravity="center"
+                    android:alpha="0.45"
+                    android:background="@drawable/bg_about_glow" />
+
+                <ImageView
+                    android:id="@+id/ivAboutLogo"
+                    android:layout_width="76dp"
+                    android:layout_height="76dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/app_name"
+                    android:src="@mipmap/ic_launcher" />
+            </FrameLayout>
 
             <TextView
                 android:layout_width="wrap_content"

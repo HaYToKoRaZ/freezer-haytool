@@ -38,6 +38,24 @@ jobs:
           VER=$(grep -oP 'versionName\s*=\s*"\K[^"]+' main/app/build.gradle.kts | head -n 1)
           echo "version=${VER:-1.0.0}" >> "$GITHUB_OUTPUT"
 
+      - name: Configure shared signing keystore
+        env:
+          KEYSTORE_B64: ${{ secrets.DEBUG_KEYSTORE_B64 }}
+          KEYSTORE_PASS: ${{ secrets.DEBUG_KEYSTORE_PASS }}
+          KEY_ALIAS: ${{ secrets.DEBUG_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.DEBUG_KEY_PASS }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > "$GITHUB_WORKSPACE/main/shared-debug.jks"
+            cat > "$GITHUB_WORKSPACE/main/keystore.debug.properties" <<EOF
+          storeFile=$GITHUB_WORKSPACE/main/shared-debug.jks
+          storePassword=$KEYSTORE_PASS
+          keyAlias=$KEY_ALIAS
+          keyPassword=$KEY_PASS
+          EOF
+            echo "Shared signing keystore configured."
+          fi
+
       - name: Build Debug APK
         working-directory: main
         run: gradle assembleDebug
