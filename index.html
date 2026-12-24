@@ -10,7 +10,6 @@
   <meta name="theme-color" content="#0b1220" />
   <link rel="canonical" href="https://haytokoraz.github.io/freezer-haytool/" />
 
-  <!-- Hreflang SEO -->
   <link rel="alternate" hreflang="x-default" href="https://haytokoraz.github.io/freezer-haytool/" />
   <link rel="alternate" hreflang="tr" href="https://haytokoraz.github.io/freezer-haytool/tr" />
   <link rel="alternate" hreflang="en" href="https://haytokoraz.github.io/freezer-haytool/en" />
@@ -20,7 +19,6 @@
   <link rel="alternate" hreflang="ru" href="https://haytokoraz.github.io/freezer-haytool/ru" />
   <link rel="alternate" hreflang="ar" href="https://haytokoraz.github.io/freezer-haytool/ar" />
 
-  <!-- Open Graph & Twitter Card -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Freezer HaYTooL" />
   <meta property="og:title" content="Freezer HaYTooL — Android App Freezer & Unfreezer" />
@@ -35,7 +33,6 @@
   <link rel="icon" type="image/svg+xml" href="assets/logo-dark.svg" id="siteFavicon" />
   <link rel="stylesheet" href="style.css" />
 
-  <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -61,7 +58,7 @@
 
       <nav class="nav-links" aria-label="Main Navigation">
         <a href="#features" data-i18n="nav_features">Özellikler</a>
-        <a href="#promo" data-i18n="nav_video">Tanıtım</a>
+        <a href="#profiles-showcase" data-i18n="nav_profiles">Profiller</a>
         <a href="#engines" data-i18n="nav_engines">Root &amp; Shizuku</a>
         <a href="https://haytokoraz.github.io/" target="_blank" rel="noopener" class="portal-link" data-i18n="nav_portal">🌟 Tüm Uygulamalar</a>
       </nav>
@@ -82,33 +79,117 @@
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-badge" data-i18n="hero_badge">❄️ Android APK · Root &amp; Rootsuz (Shizuku) · %100 Reklamsız</div>
-        <h1 data-i18n="hero_title">Arka Planı Dondur.<br />Pilini ve RAM'ini Geri Kazan.</h1>
-        <p class="hero-sub" data-i18n="hero_sub">
-          Freezer HaYTooL; kullanmadığın Android uygulamalarını tek dokunuşla dondurup tekrar açmanı sağlayan, 1×1 akıllı widget'lı, anlık profil kayıtlı ve sıfır telemetrili hafif Android aracıdır.
-        </p>
-        <div class="hero-actions">
-          <a href="https://github.com/HaYToKoRaZ/freezer-haytool/releases/latest" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="btn_download">⬇️ APK İndir</a>
-          <a href="https://github.com/HaYToKoRaZ/freezer-haytool" target="_blank" rel="noopener" class="btn btn-secondary" data-i18n="btn_github">💻 GitHub Reposu</a>
+    <!-- HERO + LIVE ANIMATED .hf-stage -->
+    <section class="hero pg-hero">
+      <div class="container hero-split">
+        <div class="hero-copy">
+          <div class="hero-badge" data-i18n="hero_badge">❄️ Android APK · Root &amp; Rootsuz (Shizuku) · %100 Reklamsız</div>
+          <h1 data-i18n="hero_title">Arka Planı Dondur.<br />Pilini ve RAM'ini Geri Kazan.</h1>
+          <p class="hero-sub" data-i18n="hero_sub">
+            Freezer HaYTooL; kullanmadığın Android uygulamalarını tek dokunuşla dondurup tekrar açmanı sağlayan, 1×1 akıllı widget'lı, anlık profil kayıtlı ve sıfır telemetrili hafif Android aracıdır.
+          </p>
+          <div class="hero-actions">
+            <a href="https://github.com/HaYToKoRaZ/freezer-haytool/releases/latest" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="btn_download">⬇️ APK İndir</a>
+            <a href="https://github.com/HaYToKoRaZ/freezer-haytool" target="_blank" rel="noopener" class="btn btn-secondary" data-i18n="btn_github">💻 GitHub Reposu</a>
+          </div>
+          <div class="trust-row">
+            <span data-i18n="trust_1">🛡️ Sıfır Telemetri</span>
+            <span data-i18n="trust_2">⚡ Root + Shizuku + Device Owner</span>
+            <span data-i18n="trust_3">🌍 7 Dil Desteği</span>
+          </div>
         </div>
-        <div class="trust-row">
-          <span data-i18n="trust_1">🛡️ Sıfır Telemetri</span>
-          <span data-i18n="trust_2">⚡ Root + Shizuku + Device Owner</span>
-          <span data-i18n="trust_3">🌍 7 Dil Desteği</span>
-          <span data-i18n="trust_4">📦 Yerel JSON Yedek</span>
+
+        <!-- CANLI GÖRSEL ŞÖLEN 1: 1x1 Widget & Canlı RAM/Pil Sahnesi -->
+        <div class="hf-stage" id="heroStage" aria-label="Interactive Freezer Animation">
+          <div class="hf-orb hf-orb-1"></div>
+          <div class="hf-orb hf-orb-2"></div>
+          <div class="hf-phone">
+            <div class="hf-phone-notch"></div>
+            <div class="hf-phone-header">
+              <span class="hf-dot-live"></span>
+              <span class="hf-phone-title" data-i18n="stage_live_title">1×1 Akıllı Widget</span>
+              <span class="hf-pill-state" id="heroStateBadge">❄️ DONUK</span>
+            </div>
+
+            <div class="hf-widget-grid">
+              <div class="hf-tile hf-tile-active" id="tileMain">
+                <div class="hf-ripple" id="tileRipple"></div>
+                <div class="hf-tile-icon">📱</div>
+                <div class="hf-frost-badge">❄️</div>
+                <div class="hf-tile-name">Social App</div>
+              </div>
+              <div class="hf-tile hf-tile-frozen">
+                <div class="hf-tile-icon">🛒</div>
+                <div class="hf-frost-badge">❄️</div>
+                <div class="hf-tile-name">Shopping</div>
+              </div>
+              <div class="hf-tile hf-tile-frozen">
+                <div class="hf-tile-icon">🎮</div>
+                <div class="hf-frost-badge">❄️</div>
+                <div class="hf-tile-name">Game Hub</div>
+              </div>
+              <div class="hf-tile hf-tile-open">
+                <div class="hf-tile-icon">🛡️</div>
+                <div class="hf-tile-name">Protected</div>
+              </div>
+            </div>
+
+            <div class="hf-metrics">
+              <div class="hf-metric">
+                <div class="hf-metric-row">
+                  <span data-i18n="stage_ram">RAM Kullanımı</span>
+                  <strong id="ramValue">34%</strong>
+                </div>
+                <div class="hf-bar"><div class="hf-bar-fill hf-bar-ram" id="ramBar"></div></div>
+              </div>
+              <div class="hf-metric">
+                <div class="hf-metric-row">
+                  <span data-i18n="stage_battery">Pil Tasarrufu</span>
+                  <strong id="batValue">+42%</strong>
+                </div>
+                <div class="hf-bar"><div class="hf-bar-fill hf-bar-bat" id="batBar"></div></div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="promo" class="section section-alt">
-      <div class="container" style="text-align:center;">
-        <h2 class="section-title" data-i18n="video_title">Tanıtım Videosu</h2>
-        <div class="video-frame">
-          <video id="promoVideo" controls playsinline muted loop preload="metadata">
-            <source id="promoSource" src="assets/promo-tr.mp4" type="video/mp4" />
-          </video>
+    <!-- TWO-COLUMN SHOWCASE + LIVE SNAPSHOT PROFILES .hf-stage -->
+    <section id="profiles-showcase" class="section section-alt">
+      <div class="container pg-two-col">
+        <div class="two-col-copy">
+          <div class="hero-badge" data-i18n="stage2_badge">📸 ANLIK DÜZEN (SNAPSHOT) PROFILLERI</div>
+          <h2 class="section-title-left" data-i18n="stage2_title">Tek Dokunuşla Kesin Düzene Geç</h2>
+          <p class="hero-sub-left" data-i18n="stage2_desc">
+            Mevcut donuk ve aktif uygulama düzenini tek tıkla profil olarak kaydet. Profil widget'ına veya Hızlı Ayarlar karosuna dokunduğunda cihazın asla tersini yapmadan kesin olarak o düzene geçer.
+          </p>
+          <div class="profile-pills" id="profileTabs">
+            <button class="p-pill active" data-profile="night" data-i18n="prof_night">🌙 Gece Modu</button>
+            <button class="p-pill" data-profile="work" data-i18n="prof_work">💼 Odak Modu</button>
+            <button class="p-pill" data-profile="game" data-i18n="prof_game">🎮 Oyun Modu</button>
+          </div>
+        </div>
+
+        <!-- CANLI GÖRSEL ŞÖLEN 2: Profil Anlık Düzen Geçiş Sahnesi -->
+        <div class="hf-stage hf-stage-profile" id="profileStage" aria-label="Snapshot Profile Animation">
+          <div class="hf-scanline" id="profileScan"></div>
+          <div class="hf-stage-top">
+            <span class="hf-stage-chip" id="activeProfileChip">🌙 Gece Modu</span>
+            <span class="hf-stage-meta" id="activeProfileMeta">4 ❄️ · 2 ⚡</span>
+          </div>
+          <div class="hf-app-matrix" id="profileMatrix">
+            <div class="hf-mini-app" data-app="0"><span>💬</span><b>Chat</b><i></i></div>
+            <div class="hf-mini-app" data-app="1"><span>📸</span><b>Social</b><i></i></div>
+            <div class="hf-mini-app" data-app="2"><span>🎵</span><b>Music</b><i></i></div>
+            <div class="hf-mini-app" data-app="3"><span>🛒</span><b>Store</b><i></i></div>
+            <div class="hf-mini-app" data-app="4"><span>🗺️</span><b>Maps</b><i></i></div>
+            <div class="hf-mini-app" data-app="5"><span>🎮</span><b>Games</b><i></i></div>
+          </div>
+          <div class="hf-stage-footer">
+            <span>⚡ Snapshot Engine</span>
+            <span data-i18n="stage2_notoggle">Kesin Durum · Toggle Yok</span>
+          </div>
         </div>
       </div>
     </section>
