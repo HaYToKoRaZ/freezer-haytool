@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freezer HaYTooL — Android App Freezer &amp; Unfreezer (Root &amp; Shizuku)</title>
+  <meta name="description" content="Freezer HaYTooL: Lightweight, ad-free, zero-telemetry Android app freezer with Root & Shizuku support, 1x1 smart widgets, snapshot profiles, auto re-freeze, and local JSON backup." />
+  <meta name="keywords" content="Android app freezer, freeze apps Android, Shizuku app freezer, root app freezer, HaYTooL, battery saver Android, disable bloatware" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="canonical" href="https://haytokoraz.github.io/freezer-haytool/" />
+
+  <!-- Hreflang SEO -->
+  <link rel="alternate" hreflang="x-default" href="https://haytokoraz.github.io/freezer-haytool/" />
+  <link rel="alternate" hreflang="tr" href="https://haytokoraz.github.io/freezer-haytool/tr" />
+  <link rel="alternate" hreflang="en" href="https://haytokoraz.github.io/freezer-haytool/en" />
+  <link rel="alternate" hreflang="de" href="https://haytokoraz.github.io/freezer-haytool/de" />
+  <link rel="alternate" hreflang="es" href="https://haytokoraz.github.io/freezer-haytool/es" />
+  <link rel="alternate" hreflang="pt" href="https://haytokoraz.github.io/freezer-haytool/pt" />
+  <link rel="alternate" hreflang="ru" href="https://haytokoraz.github.io/freezer-haytool/ru" />
+  <link rel="alternate" hreflang="ar" href="https://haytokoraz.github.io/freezer-haytool/ar" />
+
+  <!-- Open Graph & Twitter Card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Freezer HaYTooL" />
+  <meta property="og:title" content="Freezer HaYTooL — Android App Freezer & Unfreezer" />
+  <meta property="og:description" content="Freeze background bloat, reclaim battery and RAM. Works on Root & Non-Root (Shizuku) Android phones with 1x1 widgets and snapshot profiles." />
+  <meta property="og:url" content="https://haytokoraz.github.io/freezer-haytool/" />
+  <meta property="og:image" content="https://haytokoraz.github.io/freezer-haytool/assets/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Freezer HaYTooL — Android App Freezer" />
+  <meta name="twitter:description" content="100% ad-free, zero-telemetry Android app freezer for Root & Shizuku." />
+  <meta name="twitter:image" content="https://haytokoraz.github.io/freezer-haytool/assets/logo.png" />
+
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Freezer HaYTooL",
+    "operatingSystem": "Android 8.0+",
+    "applicationCategory": "UtilitiesApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "author": { "@type": "Person", "name": "HaYTo", "url": "https://haytokoraz.github.io/" },
+    "url": "https://haytokoraz.github.io/freezer-haytool/",
+    "image": "https://haytokoraz.github.io/freezer-haytool/assets/logo.png",
+    "description": "Lightweight, privacy-first Android app freezer with Root and Shizuku support, 1x1 widgets, snapshot profiles, and JSON backup."
+  }
+  </script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="./">
+        <img src="assets/logo.png" alt="Freezer HaYTooL Logo" class="brand-logo" width="32" height="32" />
+        <span class="brand-name">Freezer HaYTooL</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#features" data-i18n="nav_features">Özellikler</a>
+        <a href="#promo" data-i18n="nav_video">Tanıtım</a>
+        <a href="#engines" data-i18n="nav_engines">Root &amp; Shizuku</a>
+        <a href="https://haytokoraz.github.io/" target="_blank" rel="noopener" class="portal-link" data-i18n="nav_portal">🌟 Tüm Uygulamalar</a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="lang-switcher" id="langSwitcher" aria-label="Language">
+          <button class="lang-btn" data-lang="tr" title="Türkçe"><img src="assets/flags/tr.png" alt="TR" width="20" height="14" /></button>
+          <button class="lang-btn" data-lang="en" title="English"><img src="assets/flags/gb.png" alt="EN" width="20" height="14" /></button>
+          <button class="lang-btn" data-lang="de" title="Deutsch"><img src="assets/flags/de.png" alt="DE" width="20" height="14" /></button>
+          <button class="lang-btn" data-lang="es" title="Español"><img src="assets/flags/es.png" alt="ES" width="20" height="14" /></button>
+          <button class="lang-btn" data-lang="pt" title="Português"><img src="assets/flags/pt.png" alt="PT" width="20" height="14" /></button>
+          <button class="lang-btn" data-lang="ru" title="Русский"><img src="assets/flags/ru.png" alt="RU" width="20" height="14" /></button>
+          <button class="lang-btn" data-lang="ar" title="العربية"><img src="assets/flags/sa.png" alt="AR" width="20" height="14" /></button>
+        </div>
+        <button id="themeToggle" class="theme-btn" title="Theme" aria-label="Toggle Theme">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-badge" data-i18n="hero_badge">❄️ Android APK · Root &amp; Rootsuz (Shizuku) · %100 Reklamsız</div>
+        <h1 data-i18n="hero_title">Arka Planı Dondur.<br />Pilini ve RAM'ini Geri Kazan.</h1>
+        <p class="hero-sub" data-i18n="hero_sub">
+          Freezer HaYTooL; kullanmadığın Android uygulamalarını tek dokunuşla dondurup tekrar açmanı sağlayan, 1×1 akıllı widget'lı, anlık profil kayıtlı ve sıfır telemetrili hafif Android aracıdır.
+        </p>
+        <div class="hero-actions">
+          <a href="https://github.com/HaYToKoRaZ/freezer-haytool/releases/latest" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="btn_download">⬇️ APK İndir</a>
+          <a href="https://github.com/HaYToKoRaZ/freezer-haytool" target="_blank" rel="noopener" class="btn btn-secondary" data-i18n="btn_github">💻 GitHub Reposu</a>
+        </div>
+        <div class="trust-row">
+          <span data-i18n="trust_1">🛡️ Sıfır Telemetri</span>
+          <span data-i18n="trust_2">⚡ Root + Shizuku + Device Owner</span>
+          <span data-i18n="trust_3">🌍 7 Dil Desteği</span>
+          <span data-i18n="trust_4">📦 Yerel JSON Yedek</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="promo" class="section section-alt">
+      <div class="container" style="text-align:center;">
+        <h2 class="section-title" data-i18n="video_title">Tanıtım Videosu</h2>
+        <div class="video-frame">
+          <video id="promoVideo" controls playsinline muted loop preload="metadata" poster="assets/logo.png">
+            <source id="promoSource" src="assets/promo-tr.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="features_title">Öne Çıkan Özellikler</h2>
+        <div class="grid">
+          <article class="card">
+            <div class="card-icon">🧊</div>
+            <h3 data-i18n="f1_title">1×1 Akıllı Widget'lar</h3>
+            <p data-i18n="f1_desc">Seçtiğin uygulamanın ikonu ve adıyla ana ekrana 1×1 buton ekle. Donuksa açıp doğrudan başlatır, aktifse dondurur. Arkaplan rengi, saydamlık, yazı rengi ve buz efekti özelleştirilebilir.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📸</div>
+            <h3 data-i18n="f2_title">Anlık Düzen (Snapshot) Profilleri</h3>
+            <p data-i18n="f2_desc">O anki donuk ve aktif uygulama düzenini tek tıkla profil olarak kaydet, ikon seç ve ana ekrana profil widget'ı veya Hızlı Ayarlar karosu ekle.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🌙</div>
+            <h3 data-i18n="f3_title">Ekran Kapanınca Oto-Dondurma</h3>
+            <p data-i18n="f3_desc">Widget'tan açtığın uygulamaları ekran kapandığında anında, 1 dk veya 5 dk sonra otomatik olarak yeniden dondurur.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">💾</div>
+            <h3 data-i18n="f4_title">JSON Yedek &amp; Seri Widget Yükleme</h3>
+            <p data-i18n="f4_desc">Tüm widget'larını, profillerini ve donuk uygulama listeni yerel JSON dosyasına yedekle; yeni cihazda widget'ları seri kuyrukla geri yükle.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🛡️</div>
+            <h3 data-i18n="f5_title">Korumalı Uygulamalar &amp; Çoklu Seçim</h3>
+            <p data-i18n="f5_desc">Kritik uygulamalarını kilitleyip yanlışlıkla dondurulmasını engelle. Uzun basarak onlarca uygulamayı tek seferde dondur veya aç.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🔄</div>
+            <h3 data-i18n="f6_title">Canlı Senkronizasyon &amp; A–Z Hızlı Erişim</h3>
+            <p data-i18n="f6_desc">Harici uygulamalarla yapılan dondurmalarda widget'lar anında güncellenir. Kalıcı filtreler, boyut/tarih sıralaması ve A–Z harf çubuğu ile anında bul.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="engines" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-i18n="engines_title">Hem Rootlu Hem Rootsuz Cihazlar İçin</h2>
+        <div class="engine-grid">
+          <div class="engine-card">
+            <h3>1. Root (su)</h3>
+            <p data-i18n="e1_desc">Rootlu cihazlarda anında çalışır; Ayarlar içinde tek tıkla Root Test aracı içerir.</p>
+          </div>
+          <div class="engine-card">
+            <h3>2. Shizuku (Rootsuz)</h3>
+            <p data-i18n="e2_desc">Root olmadan Kablosuz Hata Ayıklama + Shizuku ile tam dondurma ve açma gücü.</p>
+          </div>
+          <div class="engine-card">
+            <h3>3. Device Owner (ADB)</h3>
+            <p data-i18n="e3_desc">Kurumsal veya ADB üzerinden Device Owner tanımlı cihazlar için yerel sistem desteği.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Freezer HaYTooL</strong> · MIT License · © 2026 HaYTo
+      </div>
+      <div class="footer-links">
+        <a href="https://haytokoraz.github.io/" target="_blank" rel="noopener" data-i18n="footer_portal">🌐 HaYTooL Portalı</a>
+        <a href="privacy.html" data-i18n="footer_privacy">Gizlilik Politikası</a>
+        <a href="terms.html" data-i18n="footer_terms">Kullanım Şartları</a>
+        <a href="mailto:korazhayto@gmail.com">korazhayto@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

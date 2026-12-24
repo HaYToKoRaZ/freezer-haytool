@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://haytokoraz.github.io/freezer-haytool/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://haytokoraz.github.io/freezer-haytool/tr" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://haytokoraz.github.io/freezer-haytool/en" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://haytokoraz.github.io/freezer-haytool/de" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://haytokoraz.github.io/freezer-haytool/es" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://haytokoraz.github.io/freezer-haytool/pt" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://haytokoraz.github.io/freezer-haytool/ru" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://haytokoraz.github.io/freezer-haytool/ar" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://haytokoraz.github.io/freezer-haytool/privacy.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://haytokoraz.github.io/freezer-haytool/terms.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>
