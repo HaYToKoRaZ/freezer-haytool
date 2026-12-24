@@ -90,8 +90,10 @@ function syncLangUrl(lang) {
       .replace(/\/index\.html$/i, "")
       .replace(new RegExp("/(" + SUPPORTED_LANGS.join("|") + ")/?$", "i"), "")
       .replace(/\/+$/, "");
-    const nextUrl = `${cleanPath}/${lang}`;
-    if (location.pathname !== nextUrl) history.replaceState(null, "", nextUrl);
+    const nextUrl = `${cleanPath}/${lang}/`;
+    if (location.pathname !== nextUrl) {
+      history.replaceState(null, "", nextUrl);
+    }
   } else if (location.hash !== `#${lang}`) {
     history.replaceState(null, "", `#${lang}`);
   }
@@ -217,7 +219,8 @@ setInterval(() => {
 // === THEME & INIT ===
 function applyTheme(theme) {
   document.documentElement.setAttribute("data-theme", theme);
-  const logoSrc = theme === "light" ? "assets/logo-light.svg" : "assets/logo-dark.svg";
+  const pfx = document.body.dataset.assetPrefix || "";
+  const logoSrc = theme === "light" ? `${pfx}assets/logo-light.svg` : `${pfx}assets/logo-dark.svg`;
   const brandLogo = document.getElementById("brandLogo");
   if (brandLogo) brandLogo.src = logoSrc;
   const favicon = document.getElementById("siteFavicon");

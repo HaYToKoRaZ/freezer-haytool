@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freezer HaYTooL — Android App Freezer (Root &amp; Shizuku)</title>
+  <meta name="description" content="Freeze background Android apps in one tap to save battery and RAM. Supports Root and Shizuku with 1x1 widgets, snapshot profiles, and local JSON backup." />
+  <meta name="keywords" content="Android app freezer, freeze apps Android, Shizuku app freezer, root app freezer, HaYTooL, battery saver Android, disable bloatware" />
+  <meta name="author" content="HaYTo" />
+  <meta name="publisher" content="HaYTooL" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="canonical" href="https://haytokoraz.github.io/freezer-haytool/pt/" />
+
+  <!-- Hreflang SEO -->
+  <link rel="alternate" hreflang="x-default" href="https://haytokoraz.github.io/freezer-haytool/" />
+  <link rel="alternate" hreflang="en" href="https://haytokoraz.github.io/freezer-haytool/en" />
+  <link rel="alternate" hreflang="tr" href="https://haytokoraz.github.io/freezer-haytool/tr" />
+  <link rel="alternate" hreflang="de" href="https://haytokoraz.github.io/freezer-haytool/de" />
+  <link rel="alternate" hreflang="es" href="https://haytokoraz.github.io/freezer-haytool/es" />
+  <link rel="alternate" hreflang="pt" href="https://haytokoraz.github.io/freezer-haytool/pt" />
+  <link rel="alternate" hreflang="ru" href="https://haytokoraz.github.io/freezer-haytool/ru" />
+  <link rel="alternate" hreflang="ar" href="https://haytokoraz.github.io/freezer-haytool/ar" />
+
+  <!-- Open Graph (Facebook / LinkedIn / Discord) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:site_name" content="HaYTooL" />
+  <meta property="og:title" content="Freezer HaYTooL — Android App Freezer (Root & Shizuku)" />
+  <meta property="og:description" content="Freeze background Android apps in one tap to save battery and RAM. Ad-free, zero telemetry, 1x1 widgets, snapshot profiles, and local JSON backup." />
+  <meta property="og:url" content="https://haytokoraz.github.io/freezer-haytool/pt/" />
+  <meta property="og:image" content="https://haytokoraz.github.io/freezer-haytool/assets/icon-512.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="Freezer HaYTooL App Icon" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Freezer HaYTooL — Android App Freezer (Root & Shizuku)" />
+  <meta name="twitter:description" content="Freeze background Android apps in one tap. 100% ad-free, zero telemetry, Root & Shizuku support." />
+  <meta name="twitter:image" content="https://haytokoraz.github.io/freezer-haytool/assets/icon-512.png" />
+  <meta name="twitter:image:alt" content="Freezer HaYTooL App Icon" />
+
+  <!-- Favicons & Web Manifest -->
+  <link rel="icon" href="../favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48" />
+  <link rel="icon" id="siteFavicon" href="../assets/logo-dark.svg" type="image/svg+xml" sizes="any" />
+  <link rel="icon" href="../assets/icon-192.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" type="image/png" sizes="180x180" />
+  <link rel="manifest" href="../manifest.json" />
+
+  <link rel="stylesheet" href="../style.css" />
+
+  <!-- Structured Data (JSON-LD: SoftwareApplication + BreadcrumbList) -->
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Freezer HaYTooL",
+      "operatingSystem": "Android 8.0+",
+      "applicationCategory": "UtilitiesApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "HaYTo",
+        "url": "https://haytokoraz.github.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "HaYTooL",
+        "url": "https://haytokoraz.github.io/"
+      },
+      "url": "https://haytokoraz.github.io/freezer-haytool/",
+      "image": "https://haytokoraz.github.io/freezer-haytool/assets/icon-512.png",
+      "description": "Lightweight, privacy-first Android app freezer with Root and Shizuku support, 1x1 smart widgets, snapshot profiles, and local JSON backup."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "HaYTooL Portal",
+          "item": "https://haytokoraz.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Freezer HaYTooL",
+          "item": "https://haytokoraz.github.io/freezer-haytool/"
+        }
+      ]
+    }
+  ]
+  </script>
+</head>
+<body data-asset-prefix="../">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="../" title="Freezer HaYTooL Home">
+        <img id="brandLogo" src="../assets/logo-dark.svg" alt="Freezer HaYTooL Logo" class="brand-logo" width="32" height="32" />
+        <span class="brand-name">Freezer HaYTooL</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#features" title="Key Features" data-i18n="nav_features">Features</a>
+        <a href="#profiles-showcase" title="Snapshot Profiles" data-i18n="nav_profiles">Profiles</a>
+        <a href="#engines" title="Root & Shizuku Engines" data-i18n="nav_engines">Root &amp; Shizuku</a>
+        <a href="https://haytokoraz.github.io/" target="_blank" rel="nofollow noopener noreferrer" title="All HaYTooL Apps Portal" class="portal-link" data-i18n="nav_portal">🌟 All Apps</a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="lang-switcher" id="langSwitcher" aria-label="Language">
+          <button class="lang-btn" data-lang="tr" title="Türkçe"><img src="../assets/flags/tr.png" alt="Turkish language flag" width="20" height="14" loading="lazy" /></button>
+          <button class="lang-btn" data-lang="en" title="English"><img src="../assets/flags/gb.png" alt="English language flag" width="20" height="14" loading="lazy" /></button>
+          <button class="lang-btn" data-lang="de" title="Deutsch"><img src="../assets/flags/de.png" alt="German language flag" width="20" height="14" loading="lazy" /></button>
+          <button class="lang-btn" data-lang="es" title="Español"><img src="../assets/flags/es.png" alt="Spanish language flag" width="20" height="14" loading="lazy" /></button>
+          <button class="lang-btn" data-lang="pt" title="Português"><img src="../assets/flags/pt.png" alt="Portuguese language flag" width="20" height="14" loading="lazy" /></button>
+          <button class="lang-btn" data-lang="ru" title="Русский"><img src="../assets/flags/ru.png" alt="Russian language flag" width="20" height="14" loading="lazy" /></button>
+          <button class="lang-btn" data-lang="ar" title="العربية"><img src="../assets/flags/sa.png" alt="Arabic language flag" width="20" height="14" loading="lazy" /></button>
+        </div>
+        <button id="themeToggle" class="theme-btn" title="Toggle Theme" aria-label="Toggle Theme">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Visible Breadcrumb matching JSON-LD BreadcrumbList -->
+    <nav class="container breadcrumb-bar" aria-label="Breadcrumb">
+      <a href="https://haytokoraz.github.io/" target="_blank" rel="nofollow noopener noreferrer" title="HaYTooL Ecosystem Portal">HaYTooL</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Freezer HaYTooL</span>
+    </nav>
+
+    <!-- HERO + LIVE ANIMATED .hf-stage -->
+    <section class="hero pg-hero">
+      <div class="container hero-split">
+        <div class="hero-copy">
+          <div class="hero-badge" data-i18n="hero_badge">❄️ Android APK · Root &amp; Non-Root (Shizuku) · 100% Ad-Free</div>
+          <h1 data-i18n="hero_title">Freeze Background Bloat.<br />Reclaim Battery &amp; RAM.</h1>
+          <p class="hero-sub" data-i18n="hero_sub">
+            Freezer HaYTooL is a lightweight, zero-telemetry Android app freezer with 1×1 smart widgets, snapshot profiles, screen-off auto re-freeze, and local JSON backup.
+          </p>
+          <div class="hero-actions">
+            <a href="https://github.com/HaYToKoRaZ/freezer-haytool/releases/latest" target="_blank" rel="nofollow noopener noreferrer" title="Download Freezer HaYTooL APK on GitHub Releases" class="btn btn-primary" data-i18n="btn_download">⬇️ Download APK</a>
+            <a href="https://github.com/HaYToKoRaZ/freezer-haytool" target="_blank" rel="nofollow noopener noreferrer" title="Freezer HaYTooL GitHub Repository" class="btn btn-secondary" data-i18n="btn_github">💻 GitHub Repository</a>
+          </div>
+          <div class="trust-row">
+            <span data-i18n="trust_1">🛡️ Zero Telemetry</span>
+            <span data-i18n="trust_2">⚡ Root + Shizuku + Device Owner</span>
+            <span data-i18n="trust_3">🌍 7 Languages</span>
+          </div>
+        </div>
+
+        <!-- LIVE .hf-stage 1 -->
+        <div class="hf-stage" id="heroStage" aria-label="Interactive Freezer Widget Animation">
+          <div class="hf-orb hf-orb-1"></div>
+          <div class="hf-orb hf-orb-2"></div>
+          <div class="hf-phone">
+            <div class="hf-phone-notch"></div>
+            <div class="hf-phone-header">
+              <span class="hf-dot-live"></span>
+              <span class="hf-phone-title" data-i18n="stage_live_title">1×1 Smart Widget</span>
+              <span class="hf-pill-state" id="heroStateBadge">❄️ FROZEN</span>
+            </div>
+
+            <div class="hf-widget-grid">
+              <div class="hf-tile hf-tile-active" id="tileMain">
+                <div class="hf-ripple" id="tileRipple"></div>
+                <div class="hf-tile-icon">📱</div>
+                <div class="hf-frost-badge">❄️</div>
+                <div class="hf-tile-name">Social App</div>
+              </div>
+              <div class="hf-tile hf-tile-frozen">
+                <div class="hf-tile-icon">🛒</div>
+                <div class="hf-frost-badge">❄️</div>
+                <div class="hf-tile-name">Shopping</div>
+              </div>
+              <div class="hf-tile hf-tile-frozen">
+                <div class="hf-tile-icon">🎮</div>
+                <div class="hf-frost-badge">❄️</div>
+                <div class="hf-tile-name">Game Hub</div>
+              </div>
+              <div class="hf-tile hf-tile-open">
+                <div class="hf-tile-icon">🛡️</div>
+                <div class="hf-tile-name">Protected</div>
+              </div>
+            </div>
+
+            <div class="hf-metrics">
+              <div class="hf-metric">
+                <div class="hf-metric-row">
+                  <span data-i18n="stage_ram">RAM Usage</span>
+                  <strong id="ramValue">34%</strong>
+                </div>
+                <div class="hf-bar"><div class="hf-bar-fill hf-bar-ram" id="ramBar"></div></div>
+              </div>
+              <div class="hf-metric">
+                <div class="hf-metric-row">
+                  <span data-i18n="stage_battery">Battery Saved</span>
+                  <strong id="batValue">+42%</strong>
+                </div>
+                <div class="hf-bar"><div class="hf-bar-fill hf-bar-bat" id="batBar"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TWO-COLUMN SNAPSHOT PROFILES .hf-stage -->
+    <section id="profiles-showcase" class="section section-alt">
+      <div class="container pg-two-col">
+        <div class="two-col-copy">
+          <div class="hero-badge" data-i18n="stage2_badge">📸 SNAPSHOT PROFILES</div>
+          <h2 class="section-title-left" data-i18n="stage2_title">Restore Exact State in One Tap</h2>
+          <p class="hero-sub-left" data-i18n="stage2_desc">
+            Save your current frozen and active apps as a snapshot profile. Tapping your Profile Widget or Quick Settings Tile always restores that exact layout — never toggles.
+          </p>
+          <div class="profile-pills" id="profileTabs">
+            <button class="p-pill active" data-profile="night" data-i18n="prof_night">🌙 Night Mode</button>
+            <button class="p-pill" data-profile="work" data-i18n="prof_work">💼 Focus Mode</button>
+            <button class="p-pill" data-profile="game" data-i18n="prof_game">🎮 Gaming Mode</button>
+          </div>
+        </div>
+
+        <div class="hf-stage hf-stage-profile" id="profileStage" aria-label="Snapshot Profile Animation">
+          <div class="hf-scanline" id="profileScan"></div>
+          <div class="hf-stage-top">
+            <span class="hf-stage-chip" id="activeProfileChip">🌙 Night Mode</span>
+            <span class="hf-stage-meta" id="activeProfileMeta">5 ❄️ · 1 ⚡</span>
+          </div>
+          <div class="hf-app-matrix" id="profileMatrix">
+            <div class="hf-mini-app" data-app="0"><span>💬</span><b>Chat</b><i></i></div>
+            <div class="hf-mini-app" data-app="1"><span>📸</span><b>Social</b><i></i></div>
+            <div class="hf-mini-app" data-app="2"><span>🎵</span><b>Music</b><i></i></div>
+            <div class="hf-mini-app" data-app="3"><span>🛒</span><b>Store</b><i></i></div>
+            <div class="hf-mini-app" data-app="4"><span>🗺️</span><b>Maps</b><i></i></div>
+            <div class="hf-mini-app" data-app="5"><span>🎮</span><b>Games</b><i></i></div>
+          </div>
+          <div class="hf-stage-footer">
+            <span>⚡ Snapshot Engine</span>
+            <span data-i18n="stage2_notoggle">Exact State · Zero Toggle</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="features_title">Key Features</h2>
+        <div class="grid">
+          <article class="card">
+            <div class="card-icon">🧊</div>
+            <h3 data-i18n="f1_title">1×1 Smart Widgets</h3>
+            <p data-i18n="f1_desc">Pin a compact 1×1 button with the app's icon and name. Unfreezes &amp; launches when frozen, freezes when active. Customize background color, opacity, text color, and frost effect.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📸</div>
+            <h3 data-i18n="f2_title">Snapshot Profiles</h3>
+            <p data-i18n="f2_desc">Capture your current frozen/active app layout in one tap, pick an icon, and apply it anytime from a Profile Widget or Quick Settings Tile — never toggles.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🌙</div>
+            <h3 data-i18n="f3_title">Screen-Off Auto Re-Freeze</h3>
+            <p data-i18n="f3_desc">Automatically re-freezes apps launched via widget immediately, 1 min, or 5 min after turning off the screen.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">💾</div>
+            <h3 data-i18n="f4_title">JSON Backup &amp; Batch Widget Restore</h3>
+            <p data-i18n="f4_desc">Export widgets, profiles, and frozen apps to a local JSON file and batch-restore your home screen widgets rapidly.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🛡️</div>
+            <h3 data-i18n="f5_title">Protected Apps &amp; Multi-Select</h3>
+            <p data-i18n="f5_desc">Lock critical apps against accidental freezing. Long-press to batch freeze or unfreeze dozens of apps at once.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🔄</div>
+            <h3 data-i18n="f6_title">Live Sync &amp; A–Z Fast Index</h3>
+            <p data-i18n="f6_desc">Widgets update live even when apps are frozen by external tools. Persistent filters, size/date sorting, and an A–Z index sidebar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="engines" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-i18n="engines_title">Built for Both Root &amp; Non-Root Phones</h2>
+        <div class="engine-grid">
+          <div class="engine-card">
+            <h3>1. Root (su)</h3>
+            <p data-i18n="e1_desc">Works out of the box on rooted phones with a built-in one-tap Root Test in Settings.</p>
+          </div>
+          <div class="engine-card">
+            <h3>2. Shizuku (Non-Root)</h3>
+            <p data-i18n="e2_desc">Full freeze/unfreeze power without root using Wireless Debugging + Shizuku.</p>
+          </div>
+          <div class="engine-card">
+            <h3>3. Device Owner (ADB)</h3>
+            <p data-i18n="e3_desc">Native Android DevicePolicyManager support for ADB Device Owner setups.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Freezer HaYTooL</strong> · MIT License · © 2026 HaYTo
+      </div>
+      <div class="footer-links">
+        <a href="https://haytokoraz.github.io/" target="_blank" rel="nofollow noopener noreferrer" title="HaYTooL Ecosystem Portal" data-i18n="footer_portal">🌐 HaYTooL Portal</a>
+        <a href="../privacy.html" title="Privacy Policy" data-i18n="footer_privacy">Privacy Policy</a>
+        <a href="../terms.html" title="Terms of Use" data-i18n="footer_terms">Terms of Use</a>
+        <a href="mailto:korazhayto@gmail.com" title="Contact HaYTo via Email">korazhayto@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../app.js"></script>
+</body>
+</html>
