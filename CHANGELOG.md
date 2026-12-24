@@ -3,6 +3,12 @@
 This file contains version-based details of improvements, bug fixes, and optimizations made in the **Freezer HaYTooL** Android application.
 Bu dosyada, **Freezer HaYTooL** Android uygulamasında yapılan geliştirmeler, hata düzeltmeleri ve optimizasyonlar sürüm bazlı olarak listelenmektedir.
 
+## [1.0.6] - 2026-12-25
+- **docs(screenshots/readme):** `v1.0.5` ile çakışmasız alınan 5 gerçek uygulama ekran görüntüsü `README.md` ve `websites/` vitrin galerisine eklendi; `websites` dalına özel `README.md` oluşturuldu.
+
+## [1.0.5] - 2026-12-25
+- **fix(ui/edge-to-edge):** Android 15+ (SDK 35) edge-to-edge ekranlarda üst durum çubuğu, alt navigasyon çubuğu ve kamera çentiği çakışmaları `SystemBarInsets` ile tüm 7 ekranda giderildi.
+
 ## [1.0.4] - 2026-12-25
 - **refactor(updater/menu):** **"Güncellemeleri Kontrol Et"** seçeneği Hakkında sayfasından kaldırılarak ana ekran üst menüsüne (`⋮`) taşındı.
 

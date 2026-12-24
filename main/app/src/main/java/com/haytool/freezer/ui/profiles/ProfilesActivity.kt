@@ -36,6 +36,7 @@ class ProfilesActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityProfilesBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        com.haytool.freezer.ui.SystemBarInsets.apply(binding.root)
 
         binding.topAppBar.setNavigationOnClickListener { finish() }
 

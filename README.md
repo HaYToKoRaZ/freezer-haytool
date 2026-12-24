@@ -49,6 +49,15 @@
   <img src="screenshots/assets/showcase-en.svg" alt="Freezer HaYTooL Interactive Showcase" width="920" height="340" />
 </p>
 
+## 📱 App Screenshots
+<p align="center">
+  <img src="screenshots/app/01_main.png" width="175" alt="Freezer HaYTooL Main Screen — App List &amp; Filters" loading="lazy" />
+  <img src="screenshots/app/02_profiles.png" width="175" alt="Freezer HaYTooL Snapshot Profiles" loading="lazy" />
+  <img src="screenshots/app/03_settings.png" width="175" alt="Freezer HaYTooL Settings — Theme, Icon &amp; 7 Languages" loading="lazy" />
+  <img src="screenshots/app/04_backup.png" width="175" alt="Freezer HaYTooL JSON Backup &amp; Batch Widget Restore" loading="lazy" />
+  <img src="screenshots/app/05_about.png" width="175" alt="Freezer HaYTooL About Screen" loading="lazy" />
+</p>
+
 ## 🎯 Core Philosophy
 
 **Freezer HaYTooL** is a lightweight, privacy-first Android app freezer built to stop background apps from draining your battery, RAM, and mobile data — with zero ads and zero telemetry. It works seamlessly on **Rooted (`su`)**, **Non-Root (`Shizuku`)**, and **Device Owner (ADB)** devices.
@@ -73,6 +82,15 @@
 ## ✨ Canlı Görsel Önizleme
 <p align="center">
   <img src="screenshots/assets/showcase-tr.svg" alt="Freezer HaYTooL Canlı Görsel Önizleme" width="920" height="340" />
+</p>
+
+## 📱 Uygulama Ekran Görüntüleri
+<p align="center">
+  <img src="screenshots/app/01_main.png" width="175" alt="Freezer HaYTooL Ana Ekran — Uygulama Listesi ve Filtreler" loading="lazy" />
+  <img src="screenshots/app/02_profiles.png" width="175" alt="Freezer HaYTooL Anlık Düzen Profilleri" loading="lazy" />
+  <img src="screenshots/app/03_settings.png" width="175" alt="Freezer HaYTooL Ayarlar — Tema, İkon ve 7 Dil" loading="lazy" />
+  <img src="screenshots/app/04_backup.png" width="175" alt="Freezer HaYTooL JSON Yedekleme ve Seri Widget Geri Yükleme" loading="lazy" />
+  <img src="screenshots/app/05_about.png" width="175" alt="Freezer HaYTooL Hakkında Ekranı" loading="lazy" />
 </p>
 
 ## 🎯 Temel Felsefe

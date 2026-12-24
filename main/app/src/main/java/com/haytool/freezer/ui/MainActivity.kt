@@ -50,6 +50,7 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        SystemBarInsets.apply(binding.root)
 
         // Son bırakılan filtre ve sıralamayı geri yükle
         filterState = PrefsStore.getSavedFilterState(this)

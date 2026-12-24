@@ -45,6 +45,7 @@ class WidgetConfigActivity : AppCompatActivity() {
 
         binding = ActivityWidgetConfigBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        SystemBarInsets.apply(binding.root)
 
         binding.topAppBar.setNavigationOnClickListener { finish() }
 

@@ -99,6 +99,7 @@ class BackupRestoreActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityBackupRestoreBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        com.haytool.freezer.ui.SystemBarInsets.apply(binding.root)
 
         binding.topAppBar.setNavigationOnClickListener { finish() }
 
