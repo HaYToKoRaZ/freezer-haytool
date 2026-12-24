@@ -49,7 +49,9 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png" type="image/png" sizes="180x180" />
   <link rel="manifest" href="manifest.json" />
 
-  <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />  <link rel="stylesheet" href="style.css" />
 
   <!-- Structured Data (JSON-LD: SoftwareApplication + BreadcrumbList) -->
   <script type="application/ld+json">
@@ -294,6 +296,33 @@
       <div class="container">
         <h2 class="section-title" data-i18n="shots_title">App Screenshots</h2>
         <p class="shots-sub" data-i18n="shots_sub">Real screenshots captured straight from an Android device. Tap any screen to zoom in.</p>
+                <div class="hf-real-stage" id="hfRealStage">
+          <div class="hf-real-glow"></div>
+          <div class="hf-real-copy">
+            <div class="hero-badge" data-i18n="hf_real_badge">✨ LIVE HYPERFRAMES SHOWCASE</div>
+            <h3 class="hf-real-title" data-i18n="hf_real_title">Real App UI. Zero Fluff.</h3>
+            <p class="hf-real-desc" data-i18n="hf_real_desc">Cycle smoothly through all 5 real screenshots captured from a physical Android device with interactive transitions.</p>
+            <div class="hf-screen-pills" id="hfScreenPills">
+              <button type="button" class="hf-s-pill active" data-i18n="shot_main">Main Screen &amp; Filters</button>
+              <button type="button" class="hf-s-pill" data-i18n="shot_profiles">Snapshot Profiles</button>
+              <button type="button" class="hf-s-pill" data-i18n="shot_settings">Settings &amp; 7 Languages</button>
+              <button type="button" class="hf-s-pill" data-i18n="shot_backup">JSON Backup</button>
+              <button type="button" class="hf-s-pill" data-i18n="shot_about">About &amp; Ecosystem</button>
+            </div>
+          </div>
+          <div class="hf-real-device-wrap">
+            <div class="hf-real-device">
+              <div class="hf-real-screen" id="hfRealScreen">
+                <img src="assets/screenshots/01_main.png" class="active" width="1080" height="2400" alt="Freezer HaYTooL Main Screen" />
+                <img src="assets/screenshots/02_profiles.png" width="1080" height="2400" loading="lazy" alt="Freezer HaYTooL Snapshot Profiles" />
+                <img src="assets/screenshots/03_settings.png" width="1080" height="2400" loading="lazy" alt="Freezer HaYTooL Settings" />
+                <img src="assets/screenshots/04_backup.png" width="1080" height="2400" loading="lazy" alt="Freezer HaYTooL Backup" />
+                <img src="assets/screenshots/05_about.png" width="1080" height="2400" loading="lazy" alt="Freezer HaYTooL About Screen" />
+                <div class="hf-real-scan" id="hfRealScan"></div>
+              </div>
+            </div>
+          </div>
+        </div>
         <div class="shots-grid">
           <figure class="shot-card">
             <img src="assets/screenshots/01_main.png" width="1080" height="2400" loading="lazy" alt="Freezer HaYTooL Main Screen — App List &amp; Filters" />

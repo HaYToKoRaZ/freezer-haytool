@@ -23,6 +23,8 @@ const I18N = {
     f6_title: "Canlı Senkronizasyon & A–Z Hızlı Erişim", f6_desc: "Harici uygulamalarla yapılan dondurmalarda widget'lar anında güncellenir. Kalıcı filtreler, boyut/tarih sıralaması ve A–Z harf çubuğu ile anında bul.",
     shots_title: "Uygulama Ekran Görüntüleri", shots_sub: "Android cihazdan alınmış gerçek ve güncel ekran görüntüleri. Büyütmek için herhangi birine dokunun.",
     shot_main: "Ana Ekran & Filtreler", shot_profiles: "Anlık Düzen Profilleri", shot_settings: "Ayarlar & 7 Dil", shot_backup: "JSON Yedekleme", shot_about: "Hakkında & Ekosistem",
+    hf_real_badge: "✨ CANLI HYPERFRAMES VİTRİN", hf_real_title: "Gerçek Arayüz. Sıfır Süsleme.",
+    hf_real_desc: "Telefondan alınan 5 gerçek ekran arasında geçiş yap. Her dokunuşta tarama geçişiyle uygulamanın tüm akışını keşfet.",
     engines_title: "Hem Rootlu Hem Rootsuz Cihazlar İçin",
     e1_desc: "Rootlu cihazlarda anında çalışır; Ayarlar içinde tek tıkla Root Test aracı içerir.",
     e2_desc: "Root olmadan Kablosuz Hata Ayıklama + Shizuku ile tam dondurma ve açma gücü.",
@@ -51,6 +53,8 @@ const I18N = {
     f6_title: "Live Sync & A–Z Fast Index", f6_desc: "Widgets update live even when apps are frozen by external tools. Persistent filters, size/date sorting, and an A–Z index sidebar.",
     shots_title: "App Screenshots", shots_sub: "Real screenshots captured straight from an Android device. Tap any screen to zoom in.",
     shot_main: "Main Screen & Filters", shot_profiles: "Snapshot Profiles", shot_settings: "Settings & 7 Languages", shot_backup: "JSON Backup", shot_about: "About & Ecosystem",
+    hf_real_badge: "✨ LIVE HYPERFRAMES SHOWCASE", hf_real_title: "Real App UI. Zero Fluff.",
+    hf_real_desc: "Cycle smoothly through all 5 real screenshots captured from a physical Android device with interactive transitions.",
     engines_title: "Built for Both Root & Non-Root Phones",
     e1_desc: "Works out of the box on rooted phones with a built-in one-tap Root Test in Settings.",
     e2_desc: "Full freeze/unfreeze power without root using Wireless Debugging + Shizuku.",
@@ -264,3 +268,29 @@ document.querySelectorAll(".shot-card").forEach(card => {
 document.getElementById("shotLightboxClose")?.addEventListener("click", closeLightbox);
 shotLightbox?.addEventListener("click", e => { if (e.target === shotLightbox) closeLightbox(); });
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeLightbox(); });
+
+// === HYPERFRAMES REAL-SCREENSHOT 3D STAGE ===
+const hfImgs = Array.from(document.querySelectorAll("#hfRealScreen img"));
+const hfPills = Array.from(document.querySelectorAll("#hfScreenPills .hf-s-pill"));
+const hfRealScan = document.getElementById("hfRealScan");
+let hfRealIdx = 0;
+
+function showHfScreen(idx, sweep = true) {
+  if (!hfImgs.length) return;
+  hfRealIdx = (idx + hfImgs.length) % hfImgs.length;
+  hfImgs.forEach((img, i) => img.classList.toggle("active", i === hfRealIdx));
+  hfPills.forEach((btn, i) => btn.classList.toggle("active", i === hfRealIdx));
+  if (sweep && hfRealScan) {
+    hfRealScan.classList.remove("sweep");
+    void hfRealScan.offsetWidth;
+    hfRealScan.classList.add("sweep");
+  }
+}
+
+hfPills.forEach((btn, i) => {
+  btn.addEventListener("click", () => showHfScreen(i, true));
+});
+
+if (hfImgs.length) {
+  setInterval(() => showHfScreen(hfRealIdx + 1, true), 3800);
+}
