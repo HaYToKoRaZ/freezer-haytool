@@ -1,0 +1,62 @@
+# Yerel ve Hassas Dosyalar (ASLA GitHub'a yüklenmez)
+local.properties
+*.jks
+*.keystore
+signing.properties
+keystore.properties
+google-services.json
+.env
+.env.local
+
+# Android & Gradle Derleme Çıktıları
+.gradle/
+main/.gradle/
+build/
+main/build/
+main/app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.iml
+captures/
+.cxx/
+.externalNativeBuild/
+
+# IDE & Editör
+.idea/
+.vscode/
+.navigation/
+*.swp
+*.swo
+[Dd]esktop.ini
+Thumbs.db
+
+# Yedekleme ve Yerel Ajan Alanı
+.agents/
+backup/
+skills-lock.json
+
+# Log, Geçici ve Arşiv Dosyaları
+logs/
+*.log
+*.tmp
+*.bak
+*.bak*
+*.old
+*.zip
+*.7z
+*.gz
+*.tar
+dist/
+scratch/
+Temp/
+
+# Tanıtım Web Sitesi (Ayrı Git dalı / worktree olarak yönetilir)
+websites/
+
+# Codebase Memory verileri
+.codebase-memory/
+.cbmignore
+.codebaseignore

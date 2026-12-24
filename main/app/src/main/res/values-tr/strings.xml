@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Freezer HaYTooL</string>
+
+    <string name="widget_name">Uygulama Dondur / Aç</string>
+    <string name="widget_description">Seçili uygulamayı tek dokunuşla dondurur veya dondurmayı açar.</string>
+    <string name="widget_config_title">Widget İçin Uygulama Seç</string>
+    <string name="widget_config_subtitle">Dondur/Aç butonu oluşturmak için uygulamaya dokun</string>
+    <string name="widget_unconfigured">Uygulama Seç</string>
+
+    <string name="search_apps_hint">Uygulama veya paket adı ara…</string>
+    <string name="filter_all">Tümü</string>
+    <string name="filter_frozen">Dondurulmuş</string>
+    <string name="filter_active">Aktif</string>
+    <string name="filter_type_all">Tüm Türler</string>
+    <string name="filter_type_user">Kullanıcı</string>
+    <string name="filter_type_system">Sistem</string>
+
+    <string name="status_frozen">Donuk</string>
+    <string name="status_active">Aktif</string>
+    <string name="badge_system">Sistem</string>
+    <string name="app_count_format">%1$d / %2$d uygulama</string>
+    <string name="empty_app_list">Filtreye uygun uygulama bulunamadı.</string>
+
+    <string name="action_freeze">Dondur</string>
+    <string name="action_unfreeze">Aç</string>
+    <string name="action_create_widget">Widget Oluştur</string>
+    <string name="action_app_info">Uygulama Bilgisi</string>
+    <string name="action_refresh">Yenile</string>
+    <string name="action_select_backend">Mod</string>
+    <string name="action_grant_shizuku">Shizuku İzni Ver</string>
+
+    <string name="backend_checking">Root / Shizuku kontrol ediliyor…</string>
+    <string name="backend_active_root">Aktif Mod: Root (su)</string>
+    <string name="backend_active_shizuku">Aktif Mod: Shizuku (Rootsuz)</string>
+    <string name="backend_active_device_owner">Aktif Mod: Device Owner (ADB)</string>
+    <string name="backend_shizuku_needs_permission">Shizuku çalışıyor — izin gerekli</string>
+    <string name="backend_none_detected">Root veya Shizuku bulunamadı</string>
+
+    <string name="dialog_backend_title">Dondurma Motoru Seç</string>
+    <string name="backend_option_auto">Otomatik (Root → Shizuku → Device Owner)</string>
+    <string name="backend_option_root">Root (su)</string>
+    <string name="backend_option_shizuku">Shizuku (Rootsuz)</string>
+    <string name="backend_option_device_owner">Device Owner (ADB)</string>
+
+    <string name="shizuku_permission_granted">Shizuku izni verildi.</string>
+    <string name="shizuku_permission_denied">Shizuku izni reddedildi.</string>
+
+    <string name="toast_app_frozen">%1$s donduruldu</string>
+    <string name="toast_app_unfrozen">%1$s açıldı</string>
+    <string name="toast_action_failed">İşlem başarısız: %1$s</string>
+    <string name="error_no_backend">Root veya Shizuku yetkisi gerekli.</string>
+    <string name="toast_widget_pin_requested">%1$s için ana ekran widget\'ı istendi</string>
+    <string name="toast_widget_pin_unsupported">Başlatıcınız uygulama içinden widget eklemeyi desteklemiyor. Ana ekrandan widget olarak ekleyin.</string>
+
+    <string name="cd_app_icon">Uygulama ikonu</string>
+    <string name="cd_more_options">Diğer seçenekler</string>
+
+    <string name="menu_profiles">Profiller</string>
+    <string name="menu_backup_restore">Yedekle / Geri Yükle</string>
+    <string name="menu_language">Dil</string>
+    <string name="dialog_language_title">Uygulama Dili Seç</string>
+    <string name="lang_system">🌐 Sistem Varsayılanı</string>
+    <string name="lang_turkish">🇹🇷 Türkçe</string>
+    <string name="lang_english">🇬🇧 English</string>
+
+    <string name="backup_title">Yedekleme &amp; Seri Widget Yükleme</string>
+    <string name="backup_current_summary">Mevcut: %1$d widget, %2$d dondurulmuş uygulama</string>
+    <string name="backup_export_btn">Dosyaya Yedekle</string>
+    <string name="backup_import_btn">Yedek Dosyası Aç</string>
+    <string name="backup_export_success">Yedek kaydedildi (%1$d widget, %2$d donuk uygulama).</string>
+    <string name="backup_error">Yedek hatası: %1$s</string>
+    <string name="backup_loaded_info">Yüklenen yedek: %1$d widget, %2$d donuk uygulama (%3$s)</string>
+    <string name="backup_start_batch_widgets_default">Widget\'ları Seri Yükle</string>
+    <string name="backup_start_batch_widgets">Widget\'ları Seri Yükle (%1$d)</string>
+    <string name="backup_next_or_skip">Sıradaki / Atla</string>
+    <string name="backup_batch_progress">Widget ekleniyor %1$d / %2$d: %3$s</string>
+    <string name="backup_batch_done">Widget geri yükleme sırası tamamlandı.</string>
+    <string name="backup_restore_frozen_btn">Yedekteki Uygulamaları Tekrar Dondur</string>
+    <string name="backup_frozen_restored">%1$d / %2$d uygulama tekrar donduruldu.</string>
+    <string name="restore_status_pending">Bekliyor</string>
+    <string name="restore_status_pinning">Ekleniyor…</string>
+    <string name="restore_status_added">Eklendi ✓</string>
+    <string name="restore_status_missing">Yüklü değil</string>
+
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_section_engine">Dondurma Motoru &amp; Root Testi</string>
+    <string name="settings_section_theme">Tema</string>
+    <string name="settings_section_widget">Widget Görünümü</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="action_test_root">Root Test Et</string>
+    <string name="action_shizuku_short">Shizuku</string>
+    <string name="root_test_running">Root (su) test ediliyor…</string>
+    <string name="root_test_success">Root doğrulandı ✓ (%1$s)</string>
+    <string name="root_test_failed">Root bulunamadı (%1$s)</string>
+    <string name="shizuku_not_running">Shizuku servisi çalışmıyor.</string>
+    <string name="widget_preview_sample">Örnek Uygulama</string>
+    <string name="widget_style_bg_alpha">Arkaplan Saydamlığı</string>
+    <string name="widget_style_text_color">Yazı Rengi</string>
+    <string name="color_white">Beyaz</string>
+    <string name="color_black">Siyah</string>
+    <string name="color_ice">Buz Mavisi</string>
+    <string name="color_yellow">Sarı</string>
+    <string name="color_green">Yeşil</string>
+    <string name="version_label_format">Freezer HaYTooL v%1$s</string>
+
+    <string name="about_title">Hakkında &amp; Neden Freezer HaYTooL?</string>
+    <string name="about_why_title">Neden Freezer HaYTooL Kullanmalısın?</string>
+    <string name="about_why_body">• Arka planda pil, RAM ve internet tüketen uygulamaları tek dokunuşla dondurur.\n• %100 reklamsız, hafif ve sıfır telemetri (verin cihazında kalır).\n• Hem Rootlu (su) hem Rootsuz (Shizuku / Device Owner) cihazlarda çalışır.\n• Ana ekran 1x1 widget\'ları ve Ev / İş / Oyun profil otomasyonu sunar.\n• Yerel JSON yedekleme ve seri widget geri yükleme içerir.</string>
+    <string name="about_ecosystem_title">HaYTooL Ekosistemi &amp; İletişim</string>
+    <string name="about_btn_portal">🌐 HaYTooL Portalı (Tüm Uygulamalar)</string>
+    <string name="about_btn_github">💻 GitHub (HaYToKoRaZ)</string>
+    <string name="about_btn_email">✉️ İletişim: korazhayto@gmail.com</string>
+
+    <string name="profiles_title">Profiller</string>
+    <string name="profiles_empty_hint">Henüz kayıtlı profil yok. Yukarıdan mevcut düzenini tek tıkla kaydet veya özel profil oluştur.</string>
+    <string name="profile_save_current_title">Aktif Düzeni Profil Olarak Kaydet</string>
+    <string name="profile_save_current_desc">Şu an donuk ve aktif olan tüm uygulamaların düzenini kaydeder. Profil tıklandığında hep bu kesin düzene geçer (asla tersini yapmaz).</string>
+    <string name="profile_save_current_btn">Mevcut Düzeni Kaydet</string>
+    <string name="profile_new">+ Özel Profil</string>
+    <string name="profile_edit_title">Profili Düzenle</string>
+    <string name="profile_name_hint">Profil Adı</string>
+    <string name="profile_name_required">Lütfen bir profil adı gir.</string>
+    <string name="profile_saved">Profil kaydedildi: %1$s</string>
+    <string name="profile_rule_counts">%1$d dondur · %2$d aç</string>
+    <string name="profile_rule_none">Yok</string>
+    <string name="profile_apply">Uygula</string>
+    <string name="action_edit">Düzenle</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_save">Kaydet</string>
+    <string name="action_open_store">Mağazada Aç</string>
+    <string name="profile_delete_title">Profil Silinsin mi?</string>
+    <string name="profile_delete_msg">\"%1$s\" profili silinsin mi?</string>
+    <string name="profile_widget_name">Profil Widget\'ı</string>
+    <string name="profile_widget_description">Kayıtlı profil düzenini tek dokunuşla uygular.</string>
+    <string name="profile_widget_select">Profil Seç</string>
+    <string name="profile_not_found">Profil bulunamadı.</string>
+    <string name="toast_profile_applied">%1$s uygulandı: %2$d donduruldu, %3$d açıldı</string>
+
+    <string name="sort_frozen_first">Donuklar Önce</string>
+    <string name="sort_name_asc">Ad (A-Z)</string>
+    <string name="sort_install_newest">Yüklenme Tarihi</string>
+    <string name="sort_size_desc">Boyut (Büyükten)</string>
+
+    <string name="settings_section_icon">Uygulama İkonu</string>
+    <string name="icon_mode_auto">Temaya Göre</string>
+    <string name="icon_mode_hayto">HaYTo</string>
+    <string name="toast_icon_updated">Uygulama ikonu güncellendi (başlatıcıda birkaç saniye sürebilir).</string>
+
+    <string name="settings_section_appearance">Görünüm &amp; Dil</string>
+    <string name="settings_section_automation">Otomasyon</string>
+    <string name="widget_style_bg_color">Arkaplan Rengi</string>
+    <string name="color_slate">Koyu Gri</string>
+    <string name="color_purple">Mor</string>
+    <string name="color_coral">Mercan</string>
+    <string name="color_pink">Pembe</string>
+    <string name="color_orange">Turuncu</string>
+
+    <string name="settings_auto_refreeze_title">Ekran Kapanınca Otomatik Dondur</string>
+    <string name="settings_auto_refreeze_desc">Widget\'tan açılan uygulamaları ekran kapandıktan sonra otomatik tekrar dondurur.</string>
+    <string name="refreeze_off">Kapalı</string>
+    <string name="refreeze_immediate">Hemen</string>
+    <string name="refreeze_1m">1 dk sonra</string>
+    <string name="refreeze_5m">5 dk sonra</string>
+
+    <string name="settings_qs_tile_title">Hızlı Ayarlar Karosu Profili</string>
+    <string name="action_choose">Seç</string>
+    <string name="qs_tile_label">Freezer Profili</string>
+    <string name="qs_tile_subtitle_ready">Uygulamak için dokun</string>
+    <string name="qs_tile_subtitle_empty">Profil yok</string>
+    <string name="qs_tile_no_profile">Önce Profiller ekranından bir profil kaydet.</string>
+
+    <string name="action_protect_app">Korumaya Al (Kilitle)</string>
+    <string name="action_unprotect_app">Korumayı Kaldır</string>
+    <string name="toast_app_protected">%1$s dondurulmaya karşı korundu</string>
+    <string name="toast_app_unprotected">%1$s koruması kaldırıldı</string>
+    <string name="error_app_protected">%1$s korumalı. Dondurmak için önce kilidi kaldır.</string>
+    <string name="multiselect_count">%1$d seçili</string>
+    <string name="toast_batch_done">%1$d uygulama işlendi.</string>
+    <string name="toast_batch_done_protected">%1$d işlendi (%2$d korumalı atlandı).</string>
+    <string name="cd_scroll_top">Başa dön</string>
+    <string name="cd_scroll_bottom">Sona git</string>
+
+    <string name="settings_section_widget_action">Widget Tıklama Davranışı</string>
+    <string name="widget_action_toggle_only">Dondur / Donmasını Kaldır</string>
+    <string name="widget_action_unfreeze_launch">Dondur / Aç + Uygulamayı Başlat</string>
+    <string name="widget_frost_effect_toggle">Widget İkonlarında Donma Efekti</string>
+</resources>

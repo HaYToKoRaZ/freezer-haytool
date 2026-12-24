@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Arctic Slate & Ice Cyan Palette (Dark) -->
+    <color name="brand_primary">#38BDF8</color>
+    <color name="brand_on_primary">#082F49</color>
+    <color name="brand_primary_container">#0C4A6E</color>
+    <color name="brand_on_primary_container">#E0F2FE</color>
+
+    <color name="surface_bg">#0B1220</color>
+    <color name="surface_card">#131D31</color>
+    <color name="surface_stroke">#22314D</color>
+    <color name="surface_chip_bg">#1B2840</color>
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+
+    <color name="frozen_badge_bg">#0E3650</color>
+    <color name="frozen_badge_text">#7DD3FC</color>
+
+    <color name="active_badge_bg">#123824</color>
+    <color name="active_badge_text">#86EFAC</color>
+
+    <color name="system_badge_bg">#3E2A12</color>
+    <color name="system_badge_text">#FCD34D</color>
+
+    <color name="version_pill_bg">#133A56</color>
+    <color name="version_pill_text">#7DD3FC</color>
+</resources>
