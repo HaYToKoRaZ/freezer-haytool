@@ -218,10 +218,19 @@ document.querySelectorAll(".lang-btn").forEach(btn => {
   btn.addEventListener("click", () => applyLang(btn.dataset.lang, true));
 });
 
+function applyTheme(theme) {
+  document.documentElement.setAttribute("data-theme", theme);
+  const logoSrc = theme === "light" ? "assets/logo-light.svg" : "assets/logo-dark.svg";
+  const brandLogo = document.getElementById("brandLogo");
+  if (brandLogo) brandLogo.src = logoSrc;
+  const favicon = document.getElementById("siteFavicon");
+  if (favicon) favicon.href = logoSrc;
+  localStorage.setItem("freezer_site_theme", theme);
+}
+
 const savedTheme = localStorage.getItem("freezer_site_theme") || "dark";
-document.documentElement.setAttribute("data-theme", savedTheme);
+applyTheme(savedTheme);
 document.getElementById("themeToggle")?.addEventListener("click", () => {
   const cur = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-  document.documentElement.setAttribute("data-theme", cur);
-  localStorage.setItem("freezer_site_theme", cur);
+  applyTheme(cur);
 });

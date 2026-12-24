@@ -26,13 +26,13 @@
   <meta property="og:title" content="Freezer HaYTooL — Android App Freezer & Unfreezer" />
   <meta property="og:description" content="Freeze background bloat, reclaim battery and RAM. Works on Root & Non-Root (Shizuku) Android phones with 1x1 widgets and snapshot profiles." />
   <meta property="og:url" content="https://haytokoraz.github.io/freezer-haytool/" />
-  <meta property="og:image" content="https://haytokoraz.github.io/freezer-haytool/assets/logo.png" />
+  <meta property="og:image" content="https://haytokoraz.github.io/freezer-haytool/assets/logo-dark.svg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Freezer HaYTooL — Android App Freezer" />
   <meta name="twitter:description" content="100% ad-free, zero-telemetry Android app freezer for Root & Shizuku." />
-  <meta name="twitter:image" content="https://haytokoraz.github.io/freezer-haytool/assets/logo.png" />
+  <meta name="twitter:image" content="https://haytokoraz.github.io/freezer-haytool/assets/logo-dark.svg" />
 
-  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-dark.svg" id="siteFavicon" />
   <link rel="stylesheet" href="style.css" />
 
   <!-- Structured Data (JSON-LD) -->
@@ -46,7 +46,7 @@
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     "author": { "@type": "Person", "name": "HaYTo", "url": "https://haytokoraz.github.io/" },
     "url": "https://haytokoraz.github.io/freezer-haytool/",
-    "image": "https://haytokoraz.github.io/freezer-haytool/assets/logo.png",
+    "image": "https://haytokoraz.github.io/freezer-haytool/assets/logo-dark.svg",
     "description": "Lightweight, privacy-first Android app freezer with Root and Shizuku support, 1x1 widgets, snapshot profiles, and JSON backup."
   }
   </script>
@@ -55,7 +55,7 @@
   <header class="navbar">
     <div class="container nav-inner">
       <a class="brand" href="./">
-        <img src="assets/logo.png" alt="Freezer HaYTooL Logo" class="brand-logo" width="32" height="32" />
+        <img id="brandLogo" src="assets/logo-dark.svg" alt="Freezer HaYTooL Logo" class="brand-logo" width="32" height="32" />
         <span class="brand-name">Freezer HaYTooL</span>
       </a>
 
@@ -106,7 +106,7 @@
       <div class="container" style="text-align:center;">
         <h2 class="section-title" data-i18n="video_title">Tanıtım Videosu</h2>
         <div class="video-frame">
-          <video id="promoVideo" controls playsinline muted loop preload="metadata" poster="assets/logo.png">
+          <video id="promoVideo" controls playsinline muted loop preload="metadata">
             <source id="promoSource" src="assets/promo-tr.mp4" type="video/mp4" />
           </video>
         </div>
