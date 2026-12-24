@@ -6,6 +6,9 @@
         android:name="android.permission.QUERY_ALL_PACKAGES"
         tools:ignore="QueryAllPackagesPermission" />
 
+    <!-- Yalnızca kullanıcı istediğinde GitHub Releases üzerinden güncelleme kontrolü için -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:name=".FreezerApp"
         android:allowBackup="true"

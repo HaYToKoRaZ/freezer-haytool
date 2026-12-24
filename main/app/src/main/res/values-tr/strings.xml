@@ -187,4 +187,11 @@
     <string name="widget_action_toggle_only">Dondur / Donmasını Kaldır</string>
     <string name="widget_action_unfreeze_launch">Dondur / Aç + Uygulamayı Başlat</string>
     <string name="widget_frost_effect_toggle">Widget İkonlarında Donma Efekti</string>
+    <string name="action_check_updates">Güncellemeleri Kontrol Et</string>
+    <string name="update_checking">Kontrol ediliyor…</string>
+    <string name="update_available_title">Yeni Güncelleme Var</string>
+    <string name="update_available_msg">Mevcut: v%1$s\nYeni sürüm: v%2$s\n\nİndirmek için GitHub Releases açılsın mı?</string>
+    <string name="update_download_btn">İndir</string>
+    <string name="update_up_to_date">Uygulama güncel (v%1$s).</string>
+    <string name="update_check_failed">Güncelleme kontrolü başarısız: %1$s</string>
 </resources>

@@ -3,6 +3,11 @@
 This file contains version-based details of improvements, bug fixes, and optimizations made in the **Freezer HaYTooL** Android application.
 Bu dosyada, **Freezer HaYTooL** Android uygulamasında yapılan geliştirmeler, hata düzeltmeleri ve optimizasyonlar sürüm bazlı olarak listelenmektedir.
 
+## [1.0.2] - 2026-12-25
+- **feat(updater):** **Uygulama içi Güncelleme Kontrolü (`UpdateChecker`) eklendi.** Hakkında sayfasından tek tıkla GitHub Releases son sürümü kontrol edilir; yeni sürüm varsa doğrudan indirme bağlantısı sunulur (`INTERNET` izni yalnızca kullanıcı isteğiyle kullanılır).
+- **fix(seo/http-200):** **7 dil için gerçek statik sayfalar (`/en/`, `/tr/`, `/de/`, `/es/`, `/pt/`, `/ru/`, `/ar/`) oluşturuldu.** GitHub Pages'te dil bağlantılarının `404` ve `noindex` dönmesi tamamen giderildi; her sayfa HTTP 200, `index, follow`, `canonical`, `Open Graph`, `Twitter Card` ve `JSON-LD` taşır.
+- **feat(web/mobile):** Web sitesi mobil görünümü sadeleştirildi (gizlenen masaüstü nav/süs öğeleri, kompakt 2×2 widget grid, tam genişlik butonlar).
+
 ## [1.0.1] - 2026-12-25
 - **fix(ci/gitignore):** **GitHub Actions APK derleme hatası giderildi.** `.gitignore` içindeki `backup/` kuralı `/backup/` olarak düzeltilerek `main/app/src/main/java/com/haytool/freezer/backup/` ve `ui/backup/` paketlerinin GitHub'a gönderilmesi sağlandı.
 - **feat(seo/websites):** **İngilizce odaklı tam SEO paketi uygulandı:** `meta author (HaYTo)`, `meta publisher (HaYTooL)`, `canonical`, `Open Graph`, `Twitter Card`, `BreadcrumbList` + `SoftwareApplication` JSON-LD, `manifest.json`, çok boyutlu `favicon.ico`, `apple-touch-icon.png` (`180×180`), tüm dış linklerde `rel="nofollow noopener noreferrer" target="_blank"` ve açıklayıcı `title` etiketleri.

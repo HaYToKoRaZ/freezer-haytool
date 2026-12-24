@@ -187,4 +187,11 @@
     <string name="widget_action_toggle_only">Freeze / Unfreeze Only</string>
     <string name="widget_action_unfreeze_launch">Freeze / Unfreeze + Launch App</string>
     <string name="widget_frost_effect_toggle">Frozen Icon Effect on Widgets</string>
+    <string name="action_check_updates">Check for Updates</string>
+    <string name="update_checking">Checking…</string>
+    <string name="update_available_title">Update Available</string>
+    <string name="update_available_msg">Current: v%1$s\nLatest: v%2$s\n\nOpen GitHub Releases to download?</string>
+    <string name="update_download_btn">Download</string>
+    <string name="update_up_to_date">You are up to date (v%1$s).</string>
+    <string name="update_check_failed">Update check failed: %1$s</string>
 </resources>
