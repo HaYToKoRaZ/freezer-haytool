@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="screenshots/assets/logo.png" alt="Freezer HaYTooL Logo" width="110" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="screenshots/assets/logo-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="screenshots/assets/logo-dark.svg" />
+    <img src="screenshots/assets/logo-dark.svg" alt="Freezer HaYTooL Logo" width="110" />
+  </picture>
 </p>
 
 # <p align="center">❄️ Freezer HaYTooL — Android App Freezer &amp; Unfreezer</p>
