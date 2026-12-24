@@ -14,6 +14,10 @@
         android:title="@string/settings_title"
         app:showAsAction="never" />
     <item
+        android:id="@+id/menu_check_updates"
+        android:title="@string/action_check_updates"
+        app:showAsAction="never" />
+    <item
         android:id="@+id/menu_about"
         android:title="@string/about_title"
         app:showAsAction="never" />

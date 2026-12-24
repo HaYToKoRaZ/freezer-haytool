@@ -3,6 +3,9 @@
 This file contains version-based details of improvements, bug fixes, and optimizations made in the **Freezer HaYTooL** Android application.
 Bu dosyada, **Freezer HaYTooL** Android uygulamasında yapılan geliştirmeler, hata düzeltmeleri ve optimizasyonlar sürüm bazlı olarak listelenmektedir.
 
+## [1.0.4] - 2026-12-25
+- **refactor(updater/menu):** **"Güncellemeleri Kontrol Et"** seçeneği Hakkında sayfasından kaldırılarak ana ekran üst menüsüne (`⋮`) taşındı.
+
 ## [1.0.3] - 2026-12-25
 - **feat(permissions/startup):** **Açılışta otomatik yetki/backend kontrolü eklendi.** Root yoksa ve Shizuku çalışıyorsa ilk açılışta Shizuku izni otomatik istenir; güncelleme kontrolü için `ACCESS_NETWORK_STATE` izni tanımlandı.
 

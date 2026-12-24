@@ -11,6 +11,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.widget.doAfterTextChanged
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.haytool.freezer.BuildConfig
 import com.haytool.freezer.R
 import com.haytool.freezer.core.FreezerEngine
@@ -29,6 +30,7 @@ import com.haytool.freezer.ui.profiles.ProfilesActivity
 import com.haytool.freezer.ui.settings.SettingsActivity
 import com.haytool.freezer.ui.theme.LauncherIconManager
 import com.haytool.freezer.ui.widget.AppToggleWidgetProvider
+import com.haytool.freezer.updater.UpdateChecker
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -93,6 +95,10 @@ class MainActivity : AppCompatActivity() {
                 }
                 R.id.menu_settings -> {
                     startActivity(Intent(this, SettingsActivity::class.java))
+                    true
+                }
+                R.id.menu_check_updates -> {
+                    checkForUpdates()
                     true
                 }
                 R.id.menu_about -> {
@@ -382,6 +388,47 @@ class MainActivity : AppCompatActivity() {
             }
         }
         popup.show()
+    }
+
+    private fun checkForUpdates() {
+        Toast.makeText(this, R.string.update_checking, Toast.LENGTH_SHORT).show()
+        lifecycleScope.launch {
+            val res = UpdateChecker.checkLatest(BuildConfig.VERSION_NAME)
+            when {
+                !res.success -> {
+                    Toast.makeText(
+                        this@MainActivity,
+                        getString(R.string.update_check_failed, res.errorMessage ?: ""),
+                        Toast.LENGTH_LONG
+                    ).show()
+                }
+                res.hasUpdate -> {
+                    MaterialAlertDialogBuilder(this@MainActivity)
+                        .setTitle(R.string.update_available_title)
+                        .setMessage(
+                            getString(
+                                R.string.update_available_msg,
+                                BuildConfig.VERSION_NAME,
+                                res.latestVersion
+                            )
+                        )
+                        .setPositiveButton(R.string.update_download_btn) { _, _ ->
+                            runCatching {
+                                startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(res.releaseUrl)))
+                            }
+                        }
+                        .setNegativeButton(android.R.string.cancel, null)
+                        .show()
+                }
+                else -> {
+                    Toast.makeText(
+                        this@MainActivity,
+                        getString(R.string.update_up_to_date, BuildConfig.VERSION_NAME),
+                        Toast.LENGTH_SHORT
+                    ).show()
+                }
+            }
+        }
     }
 
     private fun openInStore(packageName: String) {
