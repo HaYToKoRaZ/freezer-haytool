@@ -24,7 +24,7 @@
             android:layout_height="38dp"
             android:contentDescription="@string/profiles_title"
             android:scaleType="fitCenter"
-            android:src="@drawable/ic_profile_scene" />
+            android:src="@drawable/ic_snowflake" />
 
         <TextView
             android:id="@+id/widget_profile_label"

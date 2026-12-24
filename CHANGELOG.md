@@ -1,0 +1,43 @@
+# Changelog - Release History / Sürüm Günlüğü
+
+This file contains version-based details of improvements, bug fixes, and optimizations made in the **Freezer HaYTooL** Android application.
+Bu dosyada, **Freezer HaYTooL** Android uygulamasında yapılan geliştirmeler, hata düzeltmeleri ve optimizasyonlar sürüm bazlı olarak listelenmektedir.
+
+## [1.0.0] - 2026-12-25
+- **feat(release/v1.0.0):** **Freezer HaYTooL v1.0.0 kararlı sürümüne yükseldi.**
+- **feat(i18n/7-languages):** **7 bayraklı dil desteği** eklendi (`🇹🇷 Türkçe`, `🇬🇧 English`, `🇩🇪 Deutsch`, `🇪🇸 Español`, `🇵🇹 Português`, `🇷🇺 Русский`, `🇸🇦 العربية` RTL destekli).
+- **feat(widget/frost-toggle):** Ayarlar'a **"Widget İkonlarında Donma Efekti"** anahtarı eklendi (açık/kapalı anında tüm widget'lara yansır).
+- **feat(ui/icon-sync):** Uygulama ikonu değiştirildiğinde (`Temaya Göre`, `Açık`, `Koyu`, `HaYTo`) ana sayfa üst çubuk ikonu, Hakkında ve Ayarlar önizleme ikonu da anında güncellenir.
+- **feat(web/readme):** **`websites/` tanıtım sitesi** (7 bayraklı canlı dil seçici, koyu/açık tema, gizlilik & şartlar) ve bayraklı **`README.md`** oluşturuldu.
+
+## [0.1.4] - 2026-12-24
+- **fix(widget/live-sync):** **Harici dondurma/açma canlı senkronizasyonu (`PackageStateReceiver`) eklendi.** Başka bir uygulama, ADB veya Sistem Ayarları üzerinden bir uygulama dondurulduğunda ya da açıldığında Freezer HaYTooL widget'ı anında canlı güncellenir.
+- **fix(widget/1x1-size):** Uygulama ve Profil widget'larının başlangıç boyutu kesin **1×1 ikon boyutuna** sabitlendi (`minWidth/Height 40dp`, `resizeMode="none"`, `targetCellWidth/Height="1"`).
+- **fix(widget/default-action):** Widget tıklama davranışı varsayılan olarak **`Dondur / Aç + Uygulamayı Başlat`** (`UNFREEZE_AND_LAUNCH`) yapıldı.
+- **fix(settings/wrap):** Ayarlar ekranındaki yatay kaydırmalı tüm chip grupları (İkon, Dil, Arkaplan Rengi, Saydamlık, Yazı Rengi, Otomatik Dondurma) sağa taşmadan alt satıra düzgün sarılacak şekilde güncellendi.
+
+## [0.1.3] - 2026-12-24
+- **feat(ui/list-navigation):** **Kalıcı filtre/sıralama**, **Başa / Sona Dön** hızlı butonları ve `Ad (A-Z)` sıralamasında sağ kenarda **A–Z Hızlı Harf Çubuğu** (`AlphabetIndexView`) eklendi.
+- **feat(power-features):** **4 yeni güç özelliği eklendi:** Uzun basarak **Çoklu Seçim & Toplu Dondur/Aç**, **Korumalı Uygulamalar (🛡️ Kilit)**, **Ekran Kapanınca Otomatik Tekrar Dondurma** (`AutoRefreezeManager`) ve **Hızlı Ayarlar (Quick Settings) Profil Karosu** (`ProfileTileService`).
+- **feat(settings/redesign):** **Ayarlar ekranı baştan tasarlandı:** 4 temiz kategori kartı, dinamik **Widget Arkaplan Rengi (6 renk) × Saydamlık (`%0–%100`) × 8 Yazı Rengi** ve canlı önizleme.
+- **fix(icon/version):** Uygulama ikonu seçeneği **"HaYTo"** olarak güncellendi ve şeffaf `12-removebg-preview.png` (500×500) mavi köşesiz doğrudan bağlandı; `versionName` içindeki `-debug` eki kaldırıldı (`v0.1.3`).
+
+## [0.1.2] - 2026-12-24
+- **feat(ui/redesign):** **Arctic Slate & Ice Cyan Material 3 tasarımı**, tek satır başlık + sürüm rozeti (`v0.1.2`), tek satır kompakt ikonlu filtre/sıralama çubuğu (`Donuklar Önce`, `Ad A-Z`, `Yüklenme Tarihi`, `Boyut`) ve kartlarda APK boyut bilgisi eklendi.
+- **feat(profiles/snapshot):** **Profiller anlık düzen yakalama (Snapshot) mimarisine geçirildi.** "Mevcut Düzeni Kaydet" ile o anki tüm donuk/aktif düzen tek tıkla kaydedilir, 8 hazır ikondan biri seçilebilir ve profil tıklandığında kesin olarak o düzene geçer (asla toggle yapmaz).
+- **feat(widget/launch-mode):** **Ayarlar'a Widget Tıklama Davranışı** (`Dondur / Donmasını Kaldır` vs `Dondur / Aç + Uygulamayı Başlat`) eklendi.
+- **feat(theme/launcher-icon):** **Uygulama İkonu Değiştirici** (`Temaya Göre Otomatik`, `Açık`, `Koyu`, `HHK Logo`) eklendi (`hhk.ico` 256×256 PNG olarak projeye dahil edildi).
+- **feat(menu/store):** Uygulama seçenekleri menüsüne **Mağazada Aç** (`Play Store`) eklendi ve `.agents/releases/` APK çıktıları otomatik olarak `Freezer-HaYTooL-vX.Y.Z-<variant>.apk` adıyla kaydedilmeye başlandı.
+
+## [0.1.1] - 2026-12-24
+- **feat(profiles):** **Profiller (Ev / İş / Oyun Modları) ve 1x1 Profil Widget'ı eklendi.** Her profil için uygulama bazlı `Dondur / Aç` kuralları tanımlanabilir, adı değiştirilebilir, tek tıkla uygulanabilir ve ana ekrana profil widget'ı olarak eklenebilir (`ProfileRepository`, `ProfileRunner`, `ProfileWidgetProvider`, `ProfilesActivity`, `ProfileEditActivity`).
+- **feat(settings):** **Modüler Ayarlar ekranı (`SettingsActivity`) eklendi.** Ana ekrandaki aktif mod bandı kaldırılarak Ayarlar'a taşındı; canlı **Root Test Et** butonu, **Açık / Koyu / Sistem Tema**, **Bayraklı Dil Seçici** (`🇹🇷 Türkçe`, `🇬🇧 English`, `🌐 Sistem`) ve canlı önizlemeli **Widget Yazı Rengi & Arkaplan Saydamlığı (`%0–%80`)** eklendi.
+- **feat(about):** **Hakkında & Neden Freezer HaYTooL? (`AboutActivity`)** sayfası eklendi (amaç özeti, güncel sürüm, HaYTooL Portalı, GitHub ve `korazhayto@gmail.com` iletişim bağlantıları).
+- **feat(backup):** **Yerel JSON Yedekleme & Seri Widget Geri Yükleme** eklendi (widget listesi, donuk uygulamalar ve profiller tek `.json` dosyasına kaydedilir; geri yüklerken widget'lar seri sırayla eklenir).
+- **fix(ui/widget):** **Widget 1x1 kompakt başlangıç boyutu** ayarlandı (`minWidth/Height 40dp`, `maxResize 110dp`, kompakt padding), ana uygulama listesinde ikonlardaki donma efekti kaldırılarak yalnızca widget'lara özel bırakıldı ve yeni çok katmanlı buz kristali uygulama ikonu eklendi.
+
+## [0.1.0] - 2026-12-24
+- **feat(core):** **Root (`su`), Shizuku (rootsuz) ve Device Owner (ADB) otomatik algılamalı dondurma/açma motoru (`FreezerEngine`) eklendi.**
+- **feat(ui):** **Ana ekran uygulaması (`MainActivity`) eklendi:** Anlık arama, Durum filtresi (`Tümü / Dondurulmuş / Aktif`), Tür filtresi (`Tümü / Kullanıcı / Sistem`), tek tıkla dondur/aç ve `⋮` menüsünden **Widget Oluştur** desteği.
+- **feat(widget):** **1x1 Uygulama Dondur / Aç Widget'ı (`AppToggleWidgetProvider` + `WidgetConfigActivity`) eklendi.**
+- **chore(init):** **HaYTooL standart proje iskeleti ve 12 yerel skill (`.agents/skills/`) kuruldu.**
