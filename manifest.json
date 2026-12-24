@@ -1,0 +1,27 @@
+{
+  "name": "Freezer HaYTooL — Android App Freezer",
+  "short_name": "Freezer HaYTooL",
+  "description": "Lightweight, ad-free Android app freezer and unfreezer with Root and Shizuku support, 1x1 widgets, snapshot profiles, and JSON backup.",
+  "start_url": "/freezer-haytool/",
+  "scope": "/freezer-haytool/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0284c7",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/logo-dark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

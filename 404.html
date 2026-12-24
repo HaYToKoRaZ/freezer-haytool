@@ -1,14 +1,18 @@
 <!DOCTYPE html>
-<html lang="tr" data-theme="dark">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>404 — Freezer HaYTooL</title>
+  <title>404 — Page Not Found | Freezer HaYTooL</title>
   <meta name="robots" content="noindex" />
-  <link rel="icon" type="image/svg+xml" href="assets/logo-dark.svg" />
+  <meta name="author" content="HaYTo" />
+  <meta name="publisher" content="HaYTooL" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48" />
+  <link rel="icon" href="assets/logo-dark.svg" type="image/svg+xml" sizes="any" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" type="image/png" sizes="180x180" />
+  <link rel="manifest" href="manifest.json" />
   <link rel="stylesheet" href="style.css" />
   <script>
-    // GitHub Pages dil eki yönlendirici (/tr, /en, /de, /es, /pt, /ru, /ar)
     (function () {
       var langs = ["tr", "en", "de", "es", "pt", "ru", "ar"];
       var parts = location.pathname.replace(/\/+$/, "").split("/");
@@ -27,11 +31,11 @@
     <div class="container" style="max-width:560px;text-align:center;">
       <img src="assets/logo-dark.svg" alt="Freezer HaYTooL" width="84" height="84" style="border-radius:18px;margin-bottom:14px;" />
       <h1 style="font-size:3.2rem;color:var(--accent);margin-bottom:6px;">404</h1>
-      <p style="font-size:1.15rem;margin-bottom:10px;">Sayfa Dondurulmuş veya Bulunamadı / Page Not Found</p>
+      <p style="font-size:1.15rem;margin-bottom:10px;">Page Frozen or Not Found</p>
       <p style="color:var(--muted);margin-bottom:24px;font-size:0.95rem;">
-        Aradığın bağlantı taşınmış veya mevcut değil.
+        The link you requested has moved or does not exist.
       </p>
-      <a href="./" class="btn btn-primary">❄️ Ana Sayfaya Dön / Back Home</a>
+      <a href="./" title="Back to Freezer HaYTooL Home" class="btn btn-primary">❄️ Back Home</a>
     </div>
   </main>
 </body>
