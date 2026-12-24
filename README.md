@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="screenshots/assets/logo-light.svg" />
     <source media="(prefers-color-scheme: dark)" srcset="screenshots/assets/logo-dark.svg" />
-    <img src="screenshots/assets/logo-dark.svg" alt="Freezer HaYTooL Logo" width="110" />
+    <img src="screenshots/assets/logo-dark.svg" alt="Freezer HaYTooL Logo" width="110" height="110" />
   </picture>
 </p>
 
@@ -22,13 +22,13 @@
 
 <p align="center">
   <b>🌍 7 UI Languages / 7 Uygulama Dili:</b>&nbsp;
-  <img src="screenshots/assets/flags/tr.png" width="18" height="12" alt="TR" /> Türkçe &nbsp;·&nbsp;
-  <img src="screenshots/assets/flags/gb.png" width="18" height="12" alt="EN" /> English &nbsp;·&nbsp;
-  <img src="screenshots/assets/flags/de.png" width="18" height="12" alt="DE" /> Deutsch &nbsp;·&nbsp;
-  <img src="screenshots/assets/flags/es.png" width="18" height="12" alt="ES" /> Español &nbsp;·&nbsp;
-  <img src="screenshots/assets/flags/pt.png" width="18" height="12" alt="PT" /> Português &nbsp;·&nbsp;
-  <img src="screenshots/assets/flags/ru.png" width="18" height="12" alt="RU" /> Русский &nbsp;·&nbsp;
-  <img src="screenshots/assets/flags/sa.png" width="18" height="12" alt="AR" /> العربية
+  <img src="screenshots/assets/flags/tr.png" width="18" height="12" alt="Turkish flag" /> Türkçe &nbsp;·&nbsp;
+  <img src="screenshots/assets/flags/gb.png" width="18" height="12" alt="English flag" /> English &nbsp;·&nbsp;
+  <img src="screenshots/assets/flags/de.png" width="18" height="12" alt="German flag" /> Deutsch &nbsp;·&nbsp;
+  <img src="screenshots/assets/flags/es.png" width="18" height="12" alt="Spanish flag" /> Español &nbsp;·&nbsp;
+  <img src="screenshots/assets/flags/pt.png" width="18" height="12" alt="Portuguese flag" /> Português &nbsp;·&nbsp;
+  <img src="screenshots/assets/flags/ru.png" width="18" height="12" alt="Russian flag" /> Русский &nbsp;·&nbsp;
+  <img src="screenshots/assets/flags/sa.png" width="18" height="12" alt="Arabic flag" /> العربية
 </p>
 
 <p align="center">
@@ -46,7 +46,7 @@
 
 ## ✨ Live Visual Showcase
 <p align="center">
-  <img src="screenshots/assets/showcase-en.svg" alt="Freezer HaYTooL Interactive Showcase" width="100%" />
+  <img src="screenshots/assets/showcase-en.svg" alt="Freezer HaYTooL Interactive Showcase" width="920" height="340" />
 </p>
 
 ## 🎯 Core Philosophy
@@ -72,7 +72,7 @@
 
 ## ✨ Canlı Görsel Önizleme
 <p align="center">
-  <img src="screenshots/assets/showcase-tr.svg" alt="Freezer HaYTooL Canlı Görsel Önizleme" width="100%" />
+  <img src="screenshots/assets/showcase-tr.svg" alt="Freezer HaYTooL Canlı Görsel Önizleme" width="920" height="340" />
 </p>
 
 ## 🎯 Temel Felsefe
