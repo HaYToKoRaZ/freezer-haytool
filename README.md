@@ -44,8 +44,10 @@
 
 # <img src="screenshots/assets/flags/gb.png" width="28" height="20" alt="UK Flag" /> English Version
 
-## 🎬 Promo Video
-* Watch the English promo video: [`screenshots/promo-en.mp4`](screenshots/promo-en.mp4) (also embedded on the [Official Website](https://haytokoraz.github.io/freezer-haytool/en)).
+## ✨ Live Visual Showcase
+<p align="center">
+  <img src="screenshots/assets/showcase-en.svg" alt="Freezer HaYTooL Interactive Showcase" width="100%" />
+</p>
 
 ## 🎯 Core Philosophy
 
@@ -68,8 +70,10 @@
 
 # <img src="screenshots/assets/flags/tr.png" width="28" height="20" alt="TR Flag" /> Türkçe Versiyon
 
-## 🎬 Tanıtım Videosu
-* Türkçe tanıtım videosunu izle: [`screenshots/promo-tr.mp4`](screenshots/promo-tr.mp4) ([Resmi Web Sitesi](https://haytokoraz.github.io/freezer-haytool/tr) üzerinde de gömülüdür).
+## ✨ Canlı Görsel Önizleme
+<p align="center">
+  <img src="screenshots/assets/showcase-tr.svg" alt="Freezer HaYTooL Canlı Görsel Önizleme" width="100%" />
+</p>
 
 ## 🎯 Temel Felsefe
 
