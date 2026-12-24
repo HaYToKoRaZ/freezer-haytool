@@ -3,6 +3,10 @@
 This file contains version-based details of improvements, bug fixes, and optimizations made in the **Freezer HaYTooL** Android application.
 Bu dosyada, **Freezer HaYTooL** Android uygulamasında yapılan geliştirmeler, hata düzeltmeleri ve optimizasyonlar sürüm bazlı olarak listelenmektedir.
 
+## [1.0.1] - 2026-12-25
+- **fix(ci/gitignore):** **GitHub Actions APK derleme hatası giderildi.** `.gitignore` içindeki `backup/` kuralı `/backup/` olarak düzeltilerek `main/app/src/main/java/com/haytool/freezer/backup/` ve `ui/backup/` paketlerinin GitHub'a gönderilmesi sağlandı.
+- **feat(seo/websites):** **İngilizce odaklı tam SEO paketi uygulandı:** `meta author (HaYTo)`, `meta publisher (HaYTooL)`, `canonical`, `Open Graph`, `Twitter Card`, `BreadcrumbList` + `SoftwareApplication` JSON-LD, `manifest.json`, çok boyutlu `favicon.ico`, `apple-touch-icon.png` (`180×180`), tüm dış linklerde `rel="nofollow noopener noreferrer" target="_blank"` ve açıklayıcı `title` etiketleri.
+
 ## [1.0.0] - 2026-12-25
 - **feat(release/v1.0.0):** **Freezer HaYTooL v1.0.0 kararlı sürümüne yükseldi.**
 - **feat(i18n/7-languages):** **7 bayraklı dil desteği** eklendi (`🇹🇷 Türkçe`, `🇬🇧 English`, `🇩🇪 Deutsch`, `🇪🇸 Español`, `🇵🇹 Português`, `🇷🇺 Русский`, `🇸🇦 العربية` RTL destekli).

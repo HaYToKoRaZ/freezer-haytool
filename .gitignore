@@ -35,7 +35,7 @@ Thumbs.db
 
 # Yedekleme ve Yerel Ajan Alanı
 .agents/
-backup/
+/backup/
 skills-lock.json
 
 # Log, Geçici ve Arşiv Dosyaları
