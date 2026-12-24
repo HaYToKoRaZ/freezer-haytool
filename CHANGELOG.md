@@ -3,6 +3,9 @@
 This file contains version-based details of improvements, bug fixes, and optimizations made in the **Freezer HaYTooL** Android application.
 Bu dosyada, **Freezer HaYTooL** Android uygulamasında yapılan geliştirmeler, hata düzeltmeleri ve optimizasyonlar sürüm bazlı olarak listelenmektedir.
 
+## [1.0.3] - 2026-12-25
+- **feat(permissions/startup):** **Açılışta otomatik yetki/backend kontrolü eklendi.** Root yoksa ve Shizuku çalışıyorsa ilk açılışta Shizuku izni otomatik istenir; güncelleme kontrolü için `ACCESS_NETWORK_STATE` izni tanımlandı.
+
 ## [1.0.2] - 2026-12-25
 - **feat(updater):** **Uygulama içi Güncelleme Kontrolü (`UpdateChecker`) eklendi.** Hakkında sayfasından tek tıkla GitHub Releases son sürümü kontrol edilir; yeni sürüm varsa doğrudan indirme bağlantısı sunulur (`INTERNET` izni yalnızca kullanıcı isteğiyle kullanılır).
 - **fix(seo/http-200):** **7 dil için gerçek statik sayfalar (`/en/`, `/tr/`, `/de/`, `/es/`, `/pt/`, `/ru/`, `/ar/`) oluşturuldu.** GitHub Pages'te dil bağlantılarının `404` ve `noindex` dönmesi tamamen giderildi; her sayfa HTTP 200, `index, follow`, `canonical`, `Open Graph`, `Twitter Card` ve `JSON-LD` taşır.

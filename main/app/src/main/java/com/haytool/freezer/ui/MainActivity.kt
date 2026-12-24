@@ -29,7 +29,10 @@ import com.haytool.freezer.ui.profiles.ProfilesActivity
 import com.haytool.freezer.ui.settings.SettingsActivity
 import com.haytool.freezer.ui.theme.LauncherIconManager
 import com.haytool.freezer.ui.widget.AppToggleWidgetProvider
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import rikka.shizuku.Shizuku
 import java.util.Locale
 
 class MainActivity : AppCompatActivity() {
@@ -55,6 +58,18 @@ class MainActivity : AppCompatActivity() {
         setupFilters()
         setupQuickScroll()
         loadApps()
+        checkFirstLaunchBackendPermission()
+    }
+
+    private fun checkFirstLaunchBackendPermission() {
+        lifecycleScope.launch {
+            val status = withContext(Dispatchers.IO) {
+                FreezerEngine.getStatus(this@MainActivity, forceRefreshRoot = true)
+            }
+            if (status.resolvedBackend == null && status.shizukuRunning && !status.shizukuGranted) {
+                runCatching { Shizuku.requestPermission(SHIZUKU_REQ_CODE) }
+            }
+        }
     }
 
     override fun onResume() {
@@ -378,5 +393,9 @@ class MainActivity : AppCompatActivity() {
             )
             runCatching { startActivity(webIntent) }
         }
+    }
+
+    companion object {
+        private const val SHIZUKU_REQ_CODE = 4201
     }
 }
